@@ -165,13 +165,4 @@ draftPicks <- get_draft_picks()
 
 write_csv(draftPicks, file = 'draftPicks_since_2019.csv')
 
-# combine Instat data with draft picks
-result <- draftPicks %>%
-  left_join(instatDF, by = c("player", "dob")) %>% 
-  rename(NCAA_team = 'team')
 
-result2 <- instatDF %>%
-  left_join(draftPicks, by = c("player", "dob")) %>% 
-  rename(NCAA_team = 'team')
-
-write_csv(result2, file = 'ncaa_instat.csv')
