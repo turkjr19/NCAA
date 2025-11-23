@@ -1,0 +1,336 @@
+player,NCAA_team,games_played,position,time_on_ice,power_play_time,short_handed_time,x_g_per_goal,corsi,goals,first_assist,second_assist,points,shots,shots_on_goal,year,dob,eliteID,draftYear,draftType,round,overall,draftTeam,draftLeague
+A.J. Francisco,USNTDP U18,7,D,103:59:00,9:12,10:31,-,-18,-,-,1,1,5,1,2008,2008-01-10,NA,NA,NA,NA,NA,NA,NA
+A.J. Lacroix,UMass Minuteme,5,F,41:25:00,-,3:47,-,2,-,-,-,-,4,1,2005,2005-04-25,647859,2020,whl-prospects-draft,2,34,Calgary Hitmen,WHL
+Abe Barnett,USNTDP U18,7,D,99:45:00,0:17,11:36,-,-64,-,1,-,1,7,5,2008,2008-09-21,617469,2024,ohl-priority-selection,9,173,Ottawa 67's,OHL
+Adam Kleber,Minnesota Duluth,12,D,243:42:00,3:48,34:08:00,0.16,32,2,1,-,3,42,20,2006,2006-03-24,597574,2021,whl-us-prospect-draft,2,34,Portland Winterhawks,WHL
+Adam Valentini,Michigan,2,F,29:48:00,6:46,-,-,-11,-,-,1,1,5,3,2008,2008-04-11,628138,2024,ohl-priority-selection,1,13,Mississauga Steelheads,OHL
+Aidan Lane,Harvard,5,F,70:26:00,7:09,-,1.09,5,2,-,-,2,27,13,2007,2007-02-04,577182,2023,ohl-priority-selection,4,80,Mississauga Steelheads,OHL
+Aidan Park,Michigan,12,F,142:36:00,17:49,0:39,1.16,55,3,3,2,8,22,14,2006,2006-01-06,671534,2021,whl-us-prospect-draft,1,19,Calgary Hitmen,WHL
+Aidan Willis,Air Force Falcons,10,F,155:44:00,21:44,7:49,-,4,-,3,1,4,23,13,2005,2005-01-11,664657,2020,whl-us-prospect-draft,2,44,Red Deer Rebels,WHL
+Aiden Long,Cornell,6,F,99:26:00,13:08,6:51,-,19,-,1,1,2,21,13,2005,2005-03-13,739328,2022,ohl-u18-priority-selection,3,45,Sarnia Sting,OHL
+Alex Laurenza,Union,6,F,81:42:00,13:53,0:04,0.34,42,1,-,2,3,20,13,2005,2005-02-24,726404,2021,ohl-priority-selection,11,212,Niagara IceDogs,OHL
+Alexander Bales,Providence,8,D,129:09:00,0:59,20:46,-,-3,-,-,1,1,15,9,2006,2006-07-06,NA,NA,NA,NA,NA,NA,NA
+Alexander Rybakov,Providence,7,D,93:28:00,0:10,12:19,0.15,4,1,-,-,1,14,8,2005,2005-01-14,NA,NA,NA,NA,NA,NA,NA
+Alexander Zetterberg,Minnesota State,10,F,165:50:00,38:46:00,0:28,-,-5,-,2,1,3,40,20,2006,2006-04-27,NA,NA,NA,NA,NA,NA,NA
+Alexandre Blais,UConn,10,F,112:51:00,18:13,-,0.16,-20,2,3,-,5,11,7,2005,2005-11-14,593697,2021,qmjhl-entry-draft,2,25,Rimouski Océanic,QMJHL
+Amine Hajibi,Northeastern,9,F,123:49:00,12:15,-,1.04,-34,3,2,1,6,31,16,2005,2005-05-04,639918,2022,qmjhl-entry-draft,14,249,Sherbrooke Phoenix,QMJHL
+Andrew Brown,St. Lawrence,11,D,238:45:00,33:13:00,19:55,-,-29,-,2,1,3,59,34,2005,2005-07-01,726219,2021,ohl-priority-selection,15,280,Sudbury Wolves,OHL
+Andrew Mohesky,USNTDP U18,2,F,16:51,-,-,-,-10,-,-,-,-,-,-,2008,2008-02-09,NA,NA,NA,NA,NA,NA,NA
+Andrew Strathmann,North Dakota,10,D,109:09:00,2:56,7:42,-,24,-,1,-,1,12,6,2005,2005-02-27,637628,2021,ohl-priority-selection,11,206,Flint Firebirds,OHL
+Anselmo Rego,Lindenwood,5,F,43:24:00,0:46,2:22,0.42,-2,1,-,-,1,12,7,2005,2005-06-01,535654,2021,ohl-priority-selection,8,145,Niagara IceDogs,OHL
+Anthony Allain-Samake,UConn,10,D,139:24:00,4:22,1:03,-,6,-,1,1,2,27,12,2007,2007-09-10,NA,NA,NA,NA,NA,NA,NA
+Anthony Biakabutuka,Holy Cross,2,D,10:17,-,-,-,-12,-,-,-,-,-,-,2006,2006-06-20,653590,2022,qmjhl-entry-draft,10,176,Saint John Sea Dogs,QMJHL
+Anthony Romani,Michigan State,9,F,128:03:00,19:54,0:08,0.97,76,3,1,1,5,30,15,2005,2005-07-12,603107,2021,ohl-priority-selection,3,41,North Bay Battalion,OHL
+Aram Minnetian,Boston College,9,D,202:58:00,13:27,33:08:00,-,25,-,1,-,1,19,10,2005,2005-03-01,NA,NA,NA,NA,NA,NA,NA
+Asher Barnett,Michigan,12,D,196:50:00,0:01,34:51:00,-,12,-,1,3,4,25,12,2007,2007-05-16,577011,2023,ohl-priority-selection,8,162,Ottawa 67's,OHL
+Aurelio Garcia,USNTDP U18,7,F,98:58:00,0:37,16:38,0.17,-57,2,-,-,2,4,2,2008,2008-06-03,NA,NA,NA,NA,NA,NA,NA
+Austin Baker,Michigan State,5,F,27:59:00,0:01,-,-,14,-,-,1,1,3,1,2006,2006-02-11,597849,2022,ohl-priority-selection,8,156,Owen Sound Attack,OHL
+Austin Burnevik,St. Cloud State,12,F,178:45:00,48:17:00,3:04,2.7,6,10,1,3,14,82,42,2005,2005-01-03,NA,NA,NA,NA,NA,NA,NA
+Austin Zemlak,Arizona State,3,D,14:05,-,0:18,-,5,-,-,-,-,1,-,2005,2005-02-26,506860,2020,whl-prospects-draft,1,9,Victoria Royals,WHL
+Bauer Berry,St. Thomas,8,D,114:01:00,0:29,12:10,0.02,-15,1,-,1,2,8,3,2005,2005-10-31,NA,NA,NA,NA,NA,NA,NA
+Beckett Hendrickson,Minnesota,12,F,191:48:00,19:02,6:44,0.77,-18,2,2,2,6,33,18,2005,2005-06-24,664613,2020,whl-us-prospect-draft,2,39,Winnipeg Ice,WHL
+Ben Merrill,Boston University,12,F,149:38:00,0:41,15:15,0.52,27,2,1,3,6,20,14,2005,2005-11-04,NA,NA,NA,NA,NA,NA,NA
+Ben Riche,Quinnipiac,3,F,12:22,-,-,-,-5,-,-,-,-,-,-,2005,2005-03-15,603569,2020,whl-prospects-draft,2,33,Moose Jaw Warriors,WHL
+Ben Yurchuk,Merrimack,4,F,52:43:00,1:01,5:44,-,-9,2,-,-,2,4,3,2005,2005-02-19,NA,NA,NA,NA,NA,NA,NA
+Benjamin Kevan,Arizona State,10,F,112:13:00,13:04,-,0.43,11,3,-,-,3,33,20,2007,2007-01-03,746971,2022,whl-us-prospect-draft,1,13,Everett Silvertips,WHL
+Benjamin Poitras,Brown,4,F,64:28:00,13:06,-,0.95,-23,1,-,1,2,13,5,2005,2005-07-18,691530,2021,ohl-priority-selection,5,95,Saginaw Spirit,OHL
+Blair Scott,Waterloo,1,D,17:59,1:14,1:31,-,-2,-,1,-,1,-,-,2005,2005-04-14,711670,2021,ohl-priority-selection,5,98,Soo Greyhounds,OHL
+Blake Bechen,Minnesota Duluth,11,F,131:40:00,12:38,1:31,-,-1,-,2,1,3,16,7,2005,2005-01-25,NA,NA,NA,NA,NA,NA,NA
+Blake Daniel Matheson,Long Island,6,D,69:03:00,1:48,6:45,-,8,-,2,-,2,15,8,2005,2005-06-06,NA,NA,NA,NA,NA,NA,NA
+Blake Montgomery,Wisconsin,11,F,155:59:00,10:15,0:03,2.61,21,7,-,2,9,35,24,2005,2005-05-04,675715,2021,ohl-priority-selection,9,176,London Knights,OHL
+Blake Steenerson,Vermont,7,F,82:48:00,5:50,-,-,-1,-,-,-,-,14,9,2005,2005-04-29,NA,NA,NA,NA,NA,NA,NA
+Brady Cleveland,Minnesota Duluth,11,D,103:18:00,0:06,18:34,-,-,-,-,1,1,7,6,2005,2005-04-01,717255,2023,ohl-priority-selection,7,130,Sudbury Wolves,OHL
+Brady Milburn,Denver,9,F,74:34:00,14:51,-,-,2,-,2,1,3,24,16,2005,2005-03-03,603589,2020,whl-prospects-draft,9,181,Regina Pats,WHL
+Brandon Svoboda,Boston University,12,F,202:52:00,15:25,33:13:00,0.47,20,2,4,1,7,29,21,2005,2005-02-04,705611,2021,ohl-priority-selection,12,233,Flint Firebirds,OHL
+Brayden Duy,Maryville ACHA 1,2,D,31:56:00,0:10,0:45,0.04,-8,1,-,-,1,5,4,2006,2006-03-08,NA,NA,NA,NA,NA,NA,NA
+Brayden Velliaris,Waterloo,1,D,17:13,-,1:33,-,-3,-,-,-,-,4,3,2005,2005-04-16,NA,NA,NA,NA,NA,NA,NA
+Brendan Dunphy,UConn,9,D,122:55:00,0:41,17:23,-,15,-,1,2,3,21,6,2006,2006-02-02,NA,NA,NA,NA,NA,NA,NA
+Brendan McMorrow,Denver,8,F,105:01:00,0:23,15:22,0.03,1,1,-,2,3,18,13,2006,2006-03-27,597568,2021,whl-us-prospect-draft,2,29,Spokane Chiefs,WHL
+Brendan Tighe,Brown,4,F,42:00:00,3:36,0:49,-,-24,-,-,-,-,7,4,2006,2006-08-14,NA,NA,NA,NA,NA,NA,NA
+Brian Lonergan,Bowling Green,4,D,24:58:00,0:26,0:14,-,9,-,-,-,-,3,1,2005,2005-12-28,NA,NA,NA,NA,NA,NA,NA
+Brian Nicholas,Brown,4,F,79:17:00,13:11,5:44,0.46,-20,1,-,2,3,13,4,2005,2005-03-15,NA,NA,NA,NA,NA,NA,NA
+Brock Cummings,Dartmouth,4,F,63:11:00,5:12,6:23,-,20,-,-,-,-,6,2,2005,2005-03-23,618640,2021,ohl-priority-selection,11,200,Sudbury Wolves,OHL
+Brock Devlin,Dartmouth,2,D,18:59,3:42,-,-,12,-,-,-,-,6,3,2005,2005-05-11,NA,NA,NA,NA,NA,NA,NA
+Brodie Ziemer,Minnesota,12,F,225:40:00,34:56:00,14:51,1.62,-47,4,1,3,8,62,36,2006,2006-02-22,705668,2021,whl-us-prospect-draft,2,42,Winnipeg Ice,WHL
+Brody George,USNTDP U18,7,F,92:22:00,0:32,17:35,-,-50,-,1,-,1,11,7,2008,2008-01-25,862020,2025,ohl-priority-selection,15,295,Saginaw Spirit,OHL
+Bruno Idzan,Wisconsin,8,F,86:13:00,19:22,0:03,0.28,45,3,-,1,4,23,19,2006,2006-01-16,NA,NA,NA,NA,NA,NA,NA
+Bryce Ingles,Ohio State,5,D,72:03:00,1:05,4:19,-,24,-,1,-,1,15,5,2005,2005-07-08,NA,NA,NA,NA,NA,NA,NA
+Caden Brown,Ferris State,9,F,128:11:00,21:30,0:13,-,-24,-,2,-,2,12,3,2005,2005-03-22,638609,2020,whl-prospects-draft,1,17,Prince George Cougars,WHL
+Caeden Herrington,Vermont,9,D,161:13:00,28:14:00,0:37,0.33,18,1,2,2,5,37,17,2006,2006-01-26,691831,2022,qmjhl-american-draft,2,25,Moncton Wildcats,QMJHL
+Caleb Pittsley,USNTDP U18,1,F,10:32,-,-,-,-4,-,-,-,-,-,-,2007,2007-11-16,NA,NA,NA,NA,NA,NA,NA
+Cameron Eke,Niagara,8,D,55:10:00,0:03,1:48,-,5,-,1,-,1,13,5,2005,2005-01-01,NA,NA,NA,NA,NA,NA,NA
+Carmelo Crandell,Arizona State,7,F,66:51:00,2:57,0:16,0.79,5,1,-,1,2,15,9,2005,2005-03-02,643476,2020,whl-prospects-draft,7,134,Saskatoon Blades,WHL
+Carson Birnie,Michigan Tech,9,F,96:30:00,2:06,13:58,-,22,-,-,-,-,15,7,2005,2005-02-22,603572,2020,whl-prospects-draft,8,160,Red Deer Rebels,WHL
+Carter Amico,Boston University,9,D,80:37:00,0:02,10:31,-,-24,-,-,-,-,8,1,2007,2007-03-15,851367,2023,qmjhl-entry-draft,12,219,Halifax Mooseheads,QMJHL
+Carter Peters,Briercrest College,1,F,9:05,-,-,-,-5,-,-,-,-,2,2,2007,2007-02-08,NA,NA,NA,NA,NA,NA,NA
+Carter Slaggert,Notre Dame,11,F,172:07:00,1:03,38:45:00,0.3,-9,2,-,-,2,28,14,2005,2005-03-04,NA,NA,NA,NA,NA,NA,NA
+Casey Mutryn,USNTDP U18,7,F,100:59:00,16:57,7:13,-,-40,-,1,1,2,13,8,2008,2008-07-05,NA,NA,NA,NA,NA,NA,NA
+Caton Ryan,Cornell,6,F,90:30:00,17:14,0:01,0.27,18,1,1,1,3,28,17,2006,2006-06-25,716342,2022,ohl-priority-selection,5,90,Ottawa 67's,OHL
+Cayden Lindstrom,Michigan State,9,F,132:58:00,21:01,10:50,0.65,45,1,1,-,2,38,22,2006,2006-02-03,739213,2021,whl-prospects-draft,3,54,Medicine Hat Tigers,WHL
+Charlie Cerrato,Penn State,12,F,224:52:00,73:28:00,11:31,1.59,87,4,8,6,18,54,29,2005,2005-03-10,535580,2021,ohl-priority-selection,8,148,London Knights,OHL
+Charlie Kinsman,Vermont,5,D,65:23:00,0:02,15:22,-,16,-,-,-,-,13,5,2005,2005-03-17,701591,2021,ohl-priority-selection,13,246,Flint Firebirds,OHL
+Charlie Michaud,Miami,4,D,56:55:00,-,0:07,-,17,-,-,-,-,8,2,2006,2006-08-12,NA,NA,NA,NA,NA,NA,NA
+Charlie Trethewey,Boston University,12,D,120:18:00,0:10,18:00,-,-31,-,-,1,1,17,5,2007,2007-08-02,577173,2023,ohl-priority-selection,5,96,Saginaw Spirit,OHL
+Chase Pirtle,Cornell,3,F,27:51:00,2:54,-,0.07,8,1,-,-,1,3,3,2005,2005-03-08,535650,2021,ohl-priority-selection,7,128,Erie Otters,OHL
+Chris Reiniger,Princeton,1,D,13:21,-,0:02,-,2,-,-,-,-,1,1,2006,2006-03-27,NA,NA,NA,NA,NA,NA,NA
+Christopher Lie,Ferris State,12,D,227:03:00,31:54:00,30:22:00,0.26,-35,1,1,1,3,29,7,2005,2005-07-27,NA,NA,NA,NA,NA,NA,NA
+Christopher Pelosi,Quinnipiac,11,F,202:21:00,31:24:00,21:28,2.19,58,6,-,3,9,49,32,2005,2005-03-06,NA,NA,NA,NA,NA,NA,NA
+Clarke Caswell,Denver,11,F,188:08:00,35:07:00,6:32,1.14,84,2,4,4,10,32,20,2006,2006-02-02,597712,2021,whl-prospects-draft,1,6,Swift Current Broncos,WHL
+Cole Brown,Notre Dame,11,F,166:28:00,18:38,-,0.47,48,1,3,1,5,36,19,2005,2005-04-27,738925,2021,ohl-priority-selection,3,43,Hamilton Bulldogs,OHL
+Cole Eiserman,Boston University,8,F,156:52:00,36:21:00,0:12,1.8,48,7,2,3,12,72,32,2006,2006-08-29,597619,2022,qmjhl-american-draft,1,7,Moncton Wildcats,QMJHL
+Cole Hutson,Boston University,12,D,311:47:00,51:42:00,25:41:00,2.35,33,5,6,6,17,90,43,2006,2006-06-28,597819,2022,ohl-priority-selection,15,299,Kingston Frontenacs,OHL
+Cole McKinney,Michigan,12,F,185:33:00,17:33,18:57,1.37,71,3,2,1,6,29,12,2007,2007-03-16,577022,2023,ohl-priority-selection,7,142,Ottawa 67's,OHL
+Cole Miller,Canisius,10,F,143:39:00,17:59,4:19,-,-51,-,-,1,1,25,11,2005,2005-02-04,643460,2020,whl-prospects-draft,1,16,Lethbridge Hurricanes,WHL
+Cole Reschny,North Dakota,11,F,199:16:00,42:12:00,17:18,0.74,16,2,6,2,10,42,25,2007,2007-04-06,577070,2022,whl-prospects-draft,1,3,Victoria Royals,WHL
+Cole Ward,Michigan State,4,D,12:57,0:13,2:05,-,8,-,-,-,-,5,2,2005,2005-11-12,NA,NA,NA,NA,NA,NA,NA
+Coleson Hanrahan,UMass Minuteme,4,D,5:53,-,-,-,3,-,-,-,-,3,1,2005,2005-04-16,NA,NA,NA,NA,NA,NA,NA
+Colin Ralph,Michigan State,9,D,174:12:00,2:17,30:29:00,0.02,64,1,-,1,2,35,10,2005,2005-10-04,NA,NA,NA,NA,NA,NA,NA
+Colton Roberts,Colorado College,10,D,205:47:00,30:30:00,15:37,0.3,73,1,1,4,6,31,12,2006,2006-06-08,671535,2021,whl-prospects-draft,1,11,Vancouver Giants,WHL
+Conner de Haro,New Hampshire,9,D,149:48:00,0:22,15:30,-,-31,-,-,1,1,17,12,2005,2005-10-17,NA,NA,NA,NA,NA,NA,NA
+Connor Arseneault,Cornell,4,F,30:58:00,0:13,0:02,-,18,-,1,-,1,7,5,2006,2006-03-01,NA,NA,NA,NA,NA,NA,NA
+Connor Gengle,Lindenwood,10,D,158:01:00,1:01,2:50,-,-4,-,-,1,1,25,7,2005,2005-02-16,703233,2021,ohl-priority-selection,14,273,Flint Firebirds,OHL
+Conrad Fondrk,Boston University,10,F,135:29:00,20:55,0:59,0.49,-38,2,1,2,5,24,15,2007,2007-06-01,791630,2022,whl-us-prospect-draft,1,18,Kamloops Blazers,WHL
+Cooper Cleaves,Dartmouth,3,D,49:53:00,2:15,-,-,4,-,1,-,1,7,3,2006,2006-01-05,NA,NA,NA,NA,NA,NA,NA
+Cooper Pierson,St. Lawrence,10,F,144:55:00,27:07:00,3:09,0.17,-38,1,3,-,4,20,12,2005,2005-01-06,NA,NA,NA,NA,NA,NA,NA
+Cullen Potter,Arizona State,10,F,199:03:00,55:46:00,6:02,-,18,1,3,2,6,50,25,2007,2007-01-10,577155,2023,ohl-priority-selection,5,93,Flint Firebirds,OHL
+Dain Gordon,USNTDP U18,3,F,28:18:00,0:02,-,-,-21,-,-,-,-,4,3,2008,2008-02-25,865348,2023,whl-prospects-draft,10,210,Regina Pats,WHL
+Dakoda Rheaume-Mullen,Michigan,12,D,226:45:00,30:58:00,10:09,0.4,-4,3,2,5,10,44,15,2006,2006-12-18,NA,NA,NA,NA,NA,NA,NA
+Daniel Alexander Jencko,UMass Minuteme,10,F,160:07:00,29:32:00,-,0.4,23,3,3,2,8,36,26,2005,2005-01-09,NA,NA,NA,NA,NA,NA,NA
+Daniel Astapovich,Merrimack,8,F,116:59:00,4:21,12:49,-,13,-,1,-,1,16,7,2005,2005-03-13,NA,NA,NA,NA,NA,NA,NA
+Daniel Shlaine,Minnesota Duluth,12,F,133:17:00,3:51,13:32,0.37,-9,2,1,1,4,23,13,2005,2005-10-30,NA,NA,NA,NA,NA,NA,NA
+Danny Nelson,Notre Dame,11,F,212:58:00,39:41:00,28:56:00,2.25,49,3,1,3,7,69,43,2005,2005-08-03,NA,NA,NA,NA,NA,NA,NA
+Dashel Oliver,Notre Dame,11,F,97:42:00,0:53,-,-,-2,-,1,1,2,17,12,2005,2005-02-24,NA,NA,NA,NA,NA,NA,NA
+David Adaszynski,UMass-Lowell,6,F,54:38:00,0:50,2:51,-,-17,-,-,-,-,7,-,2005,2005-05-25,643356,2020,whl-prospects-draft,6,112,Calgary Hitmen,WHL
+David Elmy,Canisius,2,F,16:20,-,-,-,-13,-,-,-,-,1,-,2005,2005-01-29,710833,2021,ohl-priority-selection,11,202,Guelph Storm,OHL
+David Klee,North Dakota,7,F,80:01:00,1:49,1:46,-,50,-,2,-,2,26,11,2005,2005-05-10,NA,NA,NA,NA,NA,NA,NA
+Dax Williams,Holy Cross,10,D,134:43:00,3:43,1:05,0.15,-8,1,-,3,4,23,5,2005,2005-09-28,711643,2020,whl-prospects-draft,6,121,Calgary Hitmen,WHL
+Dayne Beuker,USNTDP U18,7,F,119:51:00,18:51,3:07,0.23,-38,1,1,1,3,24,14,2008,2008-03-23,628121,2023,whl-prospects-draft,1,14,Lethbridge Hurricanes,WHL
+Dean Letourneau,Boston College,9,F,147:02:00,20:01,8:21,0.99,55,3,2,1,6,56,37,2006,2006-02-21,597680,2022,ohl-priority-selection,9,174,Owen Sound Attack,OHL
+Diego Buttazzoni,UMass-Lowell,4,F,55:21:00,9:48,0:03,0.31,-13,1,-,-,1,16,10,2006,2006-01-13,708439,2021,whl-prospects-draft,2,37,Medicine Hat Tigers,WHL
+Donny Bracco,Harvard,4,D,41:17:00,4:46,-,-,-3,-,-,-,-,6,2,2007,2007-07-26,NA,NA,NA,NA,NA,NA,NA
+Donovan Hamilton,Cornell,3,D,19:04,-,-,-,9,-,-,-,-,1,-,2005,2005-12-03,NA,NA,NA,NA,NA,NA,NA
+Drake Murray,Harvard,5,D,82:59:00,0:34,10:49,-,-6,-,-,2,2,8,2,2006,2006-03-29,679634,2021,whl-us-prospect-draft,2,27,Vancouver Giants,WHL
+Drew Fortescue,Boston College,9,D,179:37:00,4:53,21:16,0.08,40,2,2,1,5,33,15,2005,2005-04-28,599415,2021,ohl-priority-selection,12,222,Kitchener Rangers,OHL
+Drew Hockley,Quinnipiac,6,D,54:42:00,1:30,-,-,14,-,-,-,-,15,5,2005,2005-03-03,NA,NA,NA,NA,NA,NA,NA
+Drew Schock,Michigan,10,D,119:09:00,0:06,6:19,0.07,13,1,2,-,3,27,15,2007,2007-02-07,NA,NA,NA,NA,NA,NA,NA
+Dylan Compton,Northeastern,9,D,137:40:00,10:18,2:13,-,-10,-,-,2,2,17,6,2005,2005-01-09,603583,2020,whl-prospects-draft,5,102,Prince George Cougars,WHL
+Dylan Hunt,Yale,3,D,59:29:00,-,10:46,-,-19,-,1,-,1,3,-,2006,2006-02-09,NA,NA,NA,NA,NA,NA,NA
+Easton Wainwright,Colgate,10,F,159:01:00,8:29,6:03,-,-35,-,-,-,-,25,16,2005,2005-01-19,698043,2021,ohl-priority-selection,9,172,Sarnia Sting,OHL
+EJ Emery,North Dakota,9,D,144:05:00,0:24,20:46,0.12,16,2,-,-,2,26,12,2006,2006-03-30,618957,2021,whl-prospects-draft,3,65,Saskatoon Blades,WHL
+Elias Jansson,Michigan Tech,8,F,123:26:00,10:40,4:37,0.39,44,1,1,2,4,22,10,2005,2005-04-13,NA,NA,NA,NA,NA,NA,NA
+Elias Zimmerman,UMass Minuteme,5,F,57:04:00,0:41,-,-,-25,-,-,1,1,5,3,2005,2005-08-08,NA,NA,NA,NA,NA,NA,NA
+Elliott Groenewold,Quinnipiac,11,D,226:28:00,1:14,26:14:00,0.72,64,1,-,3,4,43,13,2006,2006-02-04,619045,2022,qmjhl-entry-draft,9,145,Cape Breton Eagles,QMJHL
+Eric Jamieson,Denver,11,D,199:03:00,5:54,22:22,0.52,49,4,1,4,9,56,24,2005,2005-07-15,670790,2020,whl-prospects-draft,9,195,Everett Silvertips,WHL
+Eric Nilson,Michigan State,9,F,137:13:00,2:35,17:59,0.4,45,1,1,1,3,19,7,2007,2007-05-11,NA,NA,NA,NA,NA,NA,NA
+Ethan Gardula,UConn,10,F,130:38:00,18:09,-,0.26,1,3,1,1,5,22,15,2005,2005-02-28,603025,2021,qmjhl-american-draft,1,18,Charlottetown Islanders,QMJHL
+Ethan Hay,Miami,8,F,139:27:00,15:35,26:19:00,0.06,18,1,3,2,6,12,10,2005,2005-01-15,726360,2021,ohl-priority-selection,3,46,Flint Firebirds,OHL
+Ethan Wyttenbach,Quinnipiac,11,F,164:36:00,39:22:00,-,1.45,2,6,6,1,13,45,19,2007,2007-02-10,577042,2025,ohl-priority-selection,4,79,Flint Firebirds,OHL
+Filip Sitar,Rensselaer,11,F,215:49:00,36:23:00,18:26,1.2,15,5,3,1,9,36,22,2005,2005-06-29,NA,NA,NA,NA,NA,NA,NA
+Finn Brink,Wisconsin,5,F,42:23:00,0:49,2:40,0.18,19,1,1,-,2,10,6,2005,2005-04-06,664595,2020,whl-us-prospect-draft,2,30,Kelowna Rockets,WHL
+Finn McLaughlin,Minnesota,11,D,124:04:00,1:10,0:02,-,-1,-,-,1,1,24,7,2006,2006-02-28,597843,2021,whl-prospects-draft,8,175,Saskatoon Blades,WHL
+Francesco Dell'Elce,UMass Minuteme,11,D,246:46:00,34:24:00,17:43,0.5,3,3,2,3,8,63,32,2005,2005-06-23,723401,2021,ohl-priority-selection,6,101,Windsor Spitfires,OHL
+Gavin Cornforth,Boston College,9,F,85:40:00,0:06,0:07,-,27,-,-,-,-,14,7,2006,2006-12-15,597531,2022,qmjhl-entry-draft,6,107,Moncton Wildcats,QMJHL
+Gavin Mccarthy,Boston University,12,D,289:46:00,5:47,35:47:00,0.29,15,3,1,1,5,48,17,2005,2005-06-02,NA,NA,NA,NA,NA,NA,NA
+Gavin McKenna,Penn State,12,F,266:56:00,84:49:00,9:33,1.71,49,4,6,4,14,104,54,2007,2007-12-20,576982,2022,whl-prospects-draft,1,1,Medicine Hat Tigers,WHL
+Giacomo Martino,Northeastern,9,F,141:13:00,21:18,-,1.29,-49,5,1,-,6,22,11,2005,2005-04-29,726425,2021,ohl-priority-selection,7,134,Niagara IceDogs,OHL
+Giovanni DiGiulian,Cornell,6,F,81:04:00,12:41,-,1.43,13,4,-,-,4,22,10,2005,2005-09-25,NA,NA,NA,NA,NA,NA,NA
+Grady Deering,Wisconsin,11,F,140:55:00,2:30,5:31,0.56,59,1,-,1,2,32,20,2005,2005-06-19,NA,NA,NA,NA,NA,NA,NA
+Grayden Slipec,Northern Michigan,10,F,196:41:00,35:59:00,23:31,-,-102,-,1,2,3,29,16,2005,2005-03-06,603588,2020,whl-prospects-draft,2,27,Kamloops Blazers,WHL
+Griffin Erdman,Northeastern,9,F,115:10:00,0:06,23:04,0.43,-6,1,2,1,4,14,6,2005,2005-02-10,NA,NA,NA,NA,NA,NA,NA
+Hagen Burrows,Denver,11,F,144:22:00,8:30,0:01,0.52,36,2,4,1,7,29,19,2005,2005-10-13,NA,NA,NA,NA,NA,NA,NA
+Hayes Hundley,St. Thomas,9,D,155:12:00,3:22,19:28,0.08,-21,1,1,-,2,28,11,2005,2005-03-22,NA,NA,NA,NA,NA,NA,NA
+Heikki Ruohonen,Harvard,5,F,87:29:00,7:39,10:13,-,12,-,-,3,3,12,6,2006,2006-06-19,NA,NA,NA,NA,NA,NA,NA
+Henry Mews,Michigan,10,D,160:48:00,33:23:00,0:11,-,76,-,3,7,10,47,24,2006,2006-03-09,577193,2022,ohl-priority-selection,1,7,Ottawa 67's,OHL
+Hoyt Stanley,Cornell,5,D,110:41:00,9:07,8:06,-,16,-,1,1,2,20,6,2005,2005-02-04,535577,2020,whl-prospects-draft,4,81,Everett Silvertips,WHL
+Hudson Gorski,Cornell,2,D,14:36,-,-,-,9,-,-,-,-,2,1,2005,2005-09-05,NA,NA,NA,NA,NA,NA,NA
+Hudson Miller,Yale,3,D,58:20:00,0:06,10:34,-,5,-,1,-,1,5,1,2005,2005-06-04,NA,NA,NA,NA,NA,NA,NA
+Hunter Anderson,Minnesota Duluth,10,F,110:05:00,4:00,-,0.48,-15,2,3,1,6,15,8,2005,2005-04-28,698050,2020,whl-us-prospect-draft,1,11,Calgary Hitmen,WHL
+Hunter McInnes,Nebraska-Omaha,1,D,9:21,-,-,-,-5,-,-,-,-,1,-,2005,2005-04-30,535609,2020,whl-prospects-draft,9,186,Vancouver Giants,WHL
+Hunter Ramos,Lake Superior State,12,F,171:58:00,10:27,0:18,1.71,-36,5,3,-,8,33,20,2005,2005-05-09,NA,NA,NA,NA,NA,NA,NA
+Ian Scherzer,Rensselaer,5,F,65:06:00,4:39,-,-,-17,-,1,-,1,13,6,2005,2005-07-03,NA,NA,NA,NA,NA,NA,NA
+Ilia Morozov,Miami,8,F,138:18:00,19:02,8:14,0.52,6,4,4,1,9,23,14,2008,2008-08-03,NA,NA,NA,NA,NA,NA,NA
+Jack Galanek,UMass Minuteme,11,F,199:29:00,29:09:00,17:07,0.33,-15,1,4,3,8,27,18,2006,2006-06-04,597643,2022,qmjhl-american-draft,1,9,Drummondville Voltigeurs,QMJHL
+Jack Kernan,North Dakota,10,F,118:55:00,17:04,1:46,0.56,28,3,1,1,5,38,18,2005,2005-03-30,NA,NA,NA,NA,NA,NA,NA
+Jack Murtagh,Boston University,12,F,164:37:00,25:48:00,-,1.09,-15,3,2,1,6,40,30,2007,2007-08-22,783165,2023,ohl-priority-selection,9,174,Guelph Storm,OHL
+Jack Pechar,Northeastern,9,F,93:52:00,3:37,0:32,-,2,-,-,1,1,14,9,2005,2005-03-20,NA,NA,NA,NA,NA,NA,NA
+Jackson Marthaler,USNTDP U18,7,D,98:07:00,0:10,9:08,-,-53,-,-,-,-,7,3,2008,2008-02-10,NA,NA,NA,NA,NA,NA,NA
+Jackson Smith,Penn State,10,D,217:29:00,49:18:00,2:43,0.26,53,2,2,4,8,61,25,2007,2007-05-13,689872,2022,whl-prospects-draft,1,2,Tri-City Americans,WHL
+Jacob Jastrzebski,Augustana,11,F,209:57:00,31:40:00,25:36:00,0.28,-17,2,3,2,7,23,18,2005,2005-07-27,NA,NA,NA,NA,NA,NA,NA
+Jacob Rombach,Minnesota,12,D,198:33:00,0:37,7:48,-,-130,-,-,-,-,13,6,2007,2007-04-01,NA,NA,NA,NA,NA,NA,NA
+Jake Fisher,Denver,11,F,143:54:00,13:06,0:03,0.83,50,3,1,3,7,39,23,2005,2005-03-27,NA,NA,NA,NA,NA,NA,NA
+Jake Gutwirth,Stonehill,8,F,68:32:00,0:34,2:14,-,7,-,-,-,-,6,3,2005,2005-05-29,NA,NA,NA,NA,NA,NA,NA
+James Hagens,Boston College,9,F,187:30:00,28:25:00,7:22,1.05,41,3,3,3,9,57,33,2006,2006-11-03,597747,2022,ohl-priority-selection,6,117,London Knights,OHL
+James Reeder,Denver,11,F,186:49:00,34:15:00,8:14,1.66,93,4,1,4,9,39,25,2005,2005-10-06,NA,NA,NA,NA,NA,NA,NA
+Jamie Glance,USNTDP U18,7,F,113:38:00,14:51,0:54,0.18,-55,1,-,1,2,20,13,2008,2008-09-23,783136,2024,qmjhl-entry-draft,6,95,Saint John Sea Dogs,QMJHL
+Jamison Sluys,Western Michigan,9,F,85:36:00,6:27,0:03,0.22,20,1,-,2,3,15,11,2005,2005-09-03,705306,2020,whl-us-prospect-draft,1,5,Prince Albert Raiders,WHL
+Javon Moore,Minnesota,12,F,170:25:00,2:18,8:27,0.32,-52,1,2,-,3,25,11,2005,2005-12-07,NA,NA,NA,NA,NA,NA,NA
+Jax Wismer,Vermont,9,D,179:17:00,22:32,14:28,0.08,-11,1,1,-,2,38,12,2005,2005-03-03,738927,2021,ohl-priority-selection,5,85,Niagara IceDogs,OHL
+Jay Feldberg,Boston University,3,F,12:46,-,0:29,-,2,-,-,-,-,-,-,2006,2006-02-21,597704,2022,ohl-priority-selection,4,75,Guelph Storm,OHL
+Jayden Perron,Michigan,12,F,164:21:00,28:58:00,0:03,0.77,49,4,4,3,11,56,31,2005,2005-01-11,648248,2020,whl-prospects-draft,2,23,Portland Winterhawks,WHL
+Jayson Shaugabay,Minnesota Duluth,12,F,207:00:00,40:19:00,3:51,0.64,78,5,9,3,17,33,20,2005,2005-04-05,664653,2020,whl-us-prospect-draft,1,6,Winnipeg Ice,WHL
+Jeremy Loranger,Nebraska-Omaha,7,F,91:31:00,19:13,0:49,-,-29,-,-,3,3,30,9,2007,2007-06-15,NA,NA,NA,NA,NA,NA,NA
+Joe Belisle,St. Cloud State,3,D,25:57:00,-,4:58,-,-,-,-,-,-,5,2,2005,2005-06-06,NA,NA,NA,NA,NA,NA,NA
+Joe Gramer,Nebraska-Omaha,6,D,49:37:00,0:18,8:58,-,-20,-,-,-,-,5,2,2005,2005-07-14,NA,NA,NA,NA,NA,NA,NA
+Joel Plante,Nebraska-Omaha,9,F,93:47:00,0:23,9:37,0.21,-40,1,-,-,1,14,10,2005,2005-06-26,NA,NA,NA,NA,NA,NA,NA
+John McNelis,Boston University,11,F,88:56:00,0:32,8:49,-,8,-,2,2,4,19,8,2006,2006-01-09,NA,NA,NA,NA,NA,NA,NA
+John Mustard,Providence,9,F,139:41:00,22:20,7:17,2.7,29,6,3,2,11,53,39,2006,2006-08-16,737981,2024,ohl-priority-selection,13,247,Barrie Colts,OHL
+John Whipple,Minnesota,12,D,210:55:00,1:17,24:21:00,-,-59,1,-,-,1,21,6,2006,2006-01-20,597751,2021,whl-us-prospect-draft,1,6,Swift Current Broncos,WHL
+Jonathan Castagna,Cornell,6,F,110:50:00,21:38,8:55,0.64,21,3,2,-,5,27,17,2005,2005-04-20,535656,2021,ohl-priority-selection,8,158,London Knights,OHL
+Jonathan Morello,Boston University,12,F,149:47:00,1:37,31:34:00,0.46,-7,3,2,1,6,18,13,2006,2006-07-31,738750,2022,ohl-priority-selection,13,260,Erie Otters,OHL
+Jordan Ronn,Minnesota State,7,F,58:13:00,5:43,-,-,-23,-,1,-,1,6,2,2005,2005-06-09,NA,NA,NA,NA,NA,NA,NA
+Joseph Connor,Northeastern,9,F,180:17:00,19:27,0:08,1.03,1,3,3,2,8,56,27,2005,2005-03-31,NA,NA,NA,NA,NA,NA,NA
+Joshua Player,New Hampshire,6,D,72:13:00,-,3:11,-,5,-,-,-,-,10,4,2005,2005-05-13,NA,NA,NA,NA,NA,NA,NA
+Joshua Zakreski,North Dakota,7,F,87:45:00,0:47,14:38,0.31,19,2,-,2,4,8,6,2005,2005-12-17,647161,2020,whl-prospects-draft,8,176,Portland Winterhawks,WHL
+Julius Sumpf,Providence,9,F,149:01:00,21:59,22:54,-,31,-,2,-,2,33,15,2005,2005-01-11,NA,NA,NA,NA,NA,NA,NA
+Justin Cloutier,Arizona State,4,F,31:46:00,0:01,-,-,-33,-,-,-,-,5,3,2005,2005-06-20,649101,2021,ohl-priority-selection,1,18,Soo Greyhounds,OHL
+Justin Kipkie,Arizona State,10,D,199:46:00,38:15:00,2:20,-,-33,-,2,1,3,48,23,2005,2005-07-28,535603,2020,whl-prospects-draft,6,126,Victoria Royals,WHL
+Justin Poirier,Maine,11,F,191:47:00,41:47:00,-,1.75,9,9,3,2,14,89,46,2006,2006-09-04,597533,2022,qmjhl-entry-draft,1,4,Baie-Comeau Drakkar,QMJHL
+Justin Stupka,Miami,8,F,126:01:00,0:17,18:23,0.74,-5,3,3,1,7,19,9,2005,2005-03-15,NA,NA,NA,NA,NA,NA,NA
+Kaden Shahan,UConn,10,F,128:22:00,19:49,4:14,0.22,-,1,2,2,5,40,25,2005,2005-05-24,NA,NA,NA,NA,NA,NA,NA
+Kai Janviriya,UConn,10,D,232:41:00,23:46,21:18,-,5,-,1,3,4,27,10,2005,2005-04-02,NA,NA,NA,NA,NA,NA,NA
+Kamil Bednarik,Boston University,12,F,226:44:00,40:55:00,31:16:00,0.94,-36,2,2,3,7,29,17,2006,2006-05-26,618959,2022,ohl-priority-selection,7,132,Kitchener Rangers,OHL
+Keaton Verhoeff,North Dakota,11,D,210:29:00,43:49:00,3:29,0.68,27,4,1,2,7,48,28,2008,2008-06-19,878326,2023,whl-prospects-draft,1,4,Victoria Royals,WHL
+Kristian Epperson,Denver,11,F,151:38:00,21:33,-,1.47,71,4,1,-,5,41,25,2006,2006-05-16,694561,2022,ohl-priority-selection,5,84,Saginaw Spirit,OHL
+Kristian Kostadinski,Boston College,7,D,70:11:00,-,4:37,-,34,-,-,1,1,8,4,2005,2005-05-20,NA,NA,NA,NA,NA,NA,NA
+Kyle Kim,Boston University,1,D,9:53,-,-,-,-1,-,-,-,-,1,-,2005,2005-01-06,710105,2021,ohl-priority-selection,15,287,Owen Sound Attack,OHL
+L.J. Mooney,Minnesota,12,F,208:36:00,36:37:00,6:38,0.78,-39,4,2,2,8,47,29,2007,2007-03-08,577166,2023,ohl-priority-selection,11,211,Kitchener Rangers,OHL
+Landan Resendes,Boston College,9,F,123:51:00,2:48,6:19,0.75,-2,1,1,-,2,30,18,2005,2005-12-10,698196,2022,qmjhl-american-draft,1,10,Rimouski Océanic,QMJHL
+Landen Hilditch,Rensselaer,5,D,36:50:00,-,0:13,-,-5,-,-,-,-,3,1,2005,2005-08-17,NA,NA,NA,NA,NA,NA,NA
+Landon Fandel,Augustana,3,D,17:49,-,0:06,-,-9,-,1,-,1,4,3,2005,2005-05-24,NA,NA,NA,NA,NA,NA,NA
+Landon Nycz,UMass Minuteme,11,D,138:12:00,0:46,0:03,0.38,-4,1,1,-,2,33,18,2007,2007-10-04,NA,NA,NA,NA,NA,NA,NA
+Larry Keenan,UMass Minuteme,11,D,245:38:00,18:06,19:12,0.25,5,2,2,1,5,68,31,2005,2005-03-15,603427,2021,ohl-priority-selection,7,133,Hamilton Bulldogs,OHL
+Lev Katzin,Penn State,12,F,105:41:00,0:45,12:21,-,32,-,-,-,-,19,16,2007,2007-05-13,577181,2023,ohl-priority-selection,5,94,Guelph Storm,OHL
+Liam Hupka,Minnesota State,9,D,88:39:00,0:08,15:18,-,6,-,-,1,1,9,3,2005,2005-06-27,664617,2020,whl-us-prospect-draft,2,32,Spokane Chiefs,WHL
+Lincoln Kuehne,Arizona State,9,D,93:13:00,0:21,18:58,-,-28,-,-,-,-,6,1,2007,2007-11-28,863700,2022,whl-us-prospect-draft,2,33,Swift Current Broncos,WHL
+Logan Hensler,Wisconsin,9,D,138:27:00,17:29,0:43,0.38,38,2,2,-,4,38,17,2006,2006-10-14,NA,NA,NA,NA,NA,NA,NA
+Logan Lutner,USNTDP U18,7,D,97:47:00,4:51,9:48,-,-43,-,-,-,-,8,4,2008,2008-02-21,629355,2023,whl-us-prospect-draft,2,44,Winnipeg Ice,WHL
+Logan Sawyer,Providence,9,F,138:53:00,21:55,0:14,0.74,12,3,5,-,8,44,24,2006,2006-05-06,577189,2022,ohl-priority-selection,2,41,Erie Otters,OHL
+Logan Stuart,USNTDP U18,6,F,93:09:00,15:30,7:08,0.21,-38,1,1,-,2,11,7,2008,2008-04-23,617642,2023,whl-us-prospect-draft,2,36,Lethbridge Hurricanes,WHL
+Luca Primerano,Robert Morris,6,F,54:08:00,-,0:53,0.32,-3,1,-,-,1,12,5,2005,2005-03-17,NA,NA,NA,NA,NA,NA,NA
+Lucas Lemieux,Rensselaer,8,D,96:59:00,0:08,1:18,-,-37,-,-,-,-,18,6,2005,2005-09-29,NA,NA,NA,NA,NA,NA,NA
+Lucas St-Louis,Harvard,5,D,93:59:00,7:13,2:33,-,-7,-,1,1,2,10,4,2005,2005-03-30,599383,2022,qmjhl-american-draft,1,2,Victoriaville Tigres,QMJHL
+Lucas Van Vliet,St. Thomas,9,F,161:31:00,36:47:00,10:03,0.44,-,2,3,2,7,43,23,2006,2006-01-25,597851,2022,ohl-priority-selection,15,288,Sarnia Sting,OHL
+Lucas Zajic,USNTDP U18,7,F,107:19:00,10:02,0:06,-,-42,-,-,1,1,22,8,2008,2008-01-19,617482,2024,ohl-priority-selection,12,233,Ottawa 67's,OHL
+Luka Radivojevic,Boston College,9,D,146:58:00,14:30,1:49,-,68,-,-,4,4,33,16,2007,2007-01-03,NA,NA,NA,NA,NA,NA,NA
+Lukas Klecka,UMass Minuteme,11,F,135:14:00,12:05,8:07,1.02,-10,4,1,1,6,21,11,2005,2005-04-12,NA,NA,NA,NA,NA,NA,NA
+Lukas McCloskey,Army West Point,9,D,177:19:00,14:21,25:52:00,0.22,-12,2,-,1,3,32,7,2005,2005-03-25,NA,NA,NA,NA,NA,NA,NA
+Lukas Peterson,Maine,10,D,133:56:00,17:10,1:12,-,29,-,2,3,5,20,5,2006,2006-02-15,NA,NA,NA,NA,NA,NA,NA
+Luke Ashton,Cornell,6,D,113:44:00,9:34,7:01,-,27,-,-,2,2,18,5,2005,2005-01-21,643357,2020,whl-prospects-draft,3,50,Red Deer Rebels,WHL
+Luke Coughlin,Maine,6,D,72:34:00,0:22,1:03,-,22,-,-,-,-,15,3,2005,2005-04-11,649021,2021,qmjhl-entry-draft,1,4,Rimouski Océanic,QMJHL
+Luke Malboeuf,Colgate,10,D,137:45:00,0:27,18:26,-,-18,-,-,1,1,12,5,2005,2005-01-07,NA,NA,NA,NA,NA,NA,NA
+Luke McCrady,Cornell,1,D,7:06,-,0:41,-,5,-,-,-,-,2,-,2005,2005-11-08,643903,2020,whl-prospects-draft,6,130,Edmonton Oil Kings,WHL
+Luke Misa,Penn State,12,F,148:11:00,21:59,0:04,0.2,59,1,-,1,2,34,21,2005,2005-11-25,698042,2021,ohl-priority-selection,1,9,Mississauga Steelheads,OHL
+Luke Osburn,Wisconsin,11,D,208:58:00,13:52,5:14,0.28,103,2,3,2,7,56,31,2006,2006-09-09,NA,NA,NA,NA,NA,NA,NA
+Luke Schairer,USNTDP U18,7,D,108:41:00,10:44,6:02,-,-62,-,-,-,-,12,5,2008,2008-01-30,912153,2025,ohl-priority-selection,8,144,Peterborough Petes,OHL
+Ma_l St-Denis,Clarkson,10,F,159:03:00,23:27,28:18:00,-,-9,-,2,2,4,21,14,2005,2005-05-15,NA,NA,NA,NA,NA,NA,NA
+Mac Swanson,North Dakota,11,F,168:21:00,32:34:00,6:43,1.26,46,5,-,7,12,29,20,2006,2006-01-10,853221,2021,whl-us-prospect-draft,1,10,Kamloops Blazers,WHL
+Malcolm Green,Princeton,5,F,57:57:00,0:06,1:08,-,-15,-,-,-,-,3,3,2005,2005-04-14,NA,NA,NA,NA,NA,NA,NA
+Malcolm Spence,Michigan,12,F,183:05:00,25:49:00,8:06,1.64,43,4,2,2,8,42,28,2006,2006-09-22,617224,2022,ohl-priority-selection,1,2,Erie Otters,OHL
+Malte Vass,Boston University,10,D,83:23:00,0:07,13:16,-,-22,-,1,1,2,5,2,2007,2007-03-28,NA,NA,NA,NA,NA,NA,NA
+Martin Masa,Providence,6,D,56:26:00,-,4:39,-,-8,-,-,-,-,4,1,2005,2005-07-14,NA,NA,NA,NA,NA,NA,NA
+Marton Bendeguz Nemes,Bentley,8,F,120:54:00,1:40,6:35,0.1,12,1,1,-,2,26,9,2005,2005-10-23,NA,NA,NA,NA,NA,NA,NA
+Mason Moe,Minnesota,10,F,129:22:00,6:24,-,0.13,-48,2,2,-,4,14,7,2007,2007-03-26,NA,NA,NA,NA,NA,NA,NA
+Matteo Michels,Vermont,9,F,122:48:00,6:27,5:45,-,-12,-,1,1,2,18,14,2005,2005-06-29,682734,2020,whl-us-prospect-draft,1,18,Regina Pats,WHL
+Matthew Buckley,Rensselaer,11,F,187:45:00,31:31:00,0:12,0.45,18,1,3,-,4,56,38,2005,2005-03-21,603428,2021,ohl-priority-selection,2,38,Oshawa Generals,OHL
+Matthew Cataldo,Brown,4,F,59:41:00,4:09,6:07,-,-6,-,1,-,1,5,4,2005,2005-05-19,NA,NA,NA,NA,NA,NA,NA
+Matthew Desiderio,Brown,4,D,85:13:00,11:50,7:22,-,-33,-,2,1,3,16,6,2005,2005-08-16,NA,NA,NA,NA,NA,NA,NA
+Matthew Lansing,Quinnipiac,11,F,136:57:00,3:07,0:31,0.18,10,3,1,-,4,31,22,2007,2007-02-24,750746,2023,ohl-priority-selection,8,144,Erie Otters,OHL
+Matthew Mania,Michigan,4,D,41:33:00,2:32,-,0.13,20,1,-,-,1,7,3,2005,2005-01-11,603136,2021,ohl-priority-selection,4,60,Sudbury Wolves,OHL
+Matthew Van Blaricom,Michigan Tech,5,F,58:22:00,0:10,6:16,-,16,-,1,1,2,14,6,2006,2006-08-26,NA,NA,NA,NA,NA,NA,NA
+Max Plante,Minnesota Duluth,12,F,234:21:00,39:32:00,29:21:00,2.74,76,10,7,4,21,70,46,2006,2006-02-20,NA,NA,NA,NA,NA,NA,NA
+Maxim Strbak,Michigan State,9,D,174:44:00,22:03,26:56:00,-,62,-,2,2,4,45,18,2005,2005-04-13,NA,NA,NA,NA,NA,NA,NA
+Maxon Vig,Bemidji State,12,D,208:18:00,0:32,39:42:00,0.18,19,1,-,-,1,24,14,2005,2005-11-17,NA,NA,NA,NA,NA,NA,NA
+Maxwell Chakrabarti,Augustana,11,D,145:10:00,1:45,4:59,-,19,-,1,1,2,31,14,2005,2005-06-21,NA,NA,NA,NA,NA,NA,NA
+Michael Burchill,Northern Michigan,11,F,176:11:00,10:27,22:04,0.54,-59,1,1,-,2,29,12,2005,2005-04-29,NA,NA,NA,NA,NA,NA,NA
+Michael Hage,Michigan,12,F,188:01:00,43:39:00,0:31,1.95,15,8,8,1,17,63,34,2006,2006-04-14,597678,2022,ohl-priority-selection,1,9,Kitchener Rangers,OHL
+Michael Hagens,Boston College,6,D,78:42:00,0:49,0:42,-,11,-,-,-,-,12,6,2005,2005-02-18,NA,NA,NA,NA,NA,NA,NA
+Michael Phelan,Miami,8,D,135:20:00,0:24,13:45,-,2,-,-,1,1,13,6,2006,2006-05-04,NA,NA,NA,NA,NA,NA,NA
+Miguel Marques,Maine,10,F,139:08:00,26:10:00,-,0.96,56,3,2,1,6,23,14,2006,2006-03-08,692787,2021,whl-prospects-draft,1,10,Lethbridge Hurricanes,WHL
+Mikey Berchild,USNTDP U18,7,F,109:40:00,16:46,2:39,0.23,-46,1,1,-,2,19,11,2008,2008-02-16,NA,NA,NA,NA,NA,NA,NA
+Nate Misskey,UMass-Lowell,10,D,209:39:00,23:49,20:51,0.22,-10,1,-,3,4,40,15,2005,2005-01-12,647080,2020,whl-prospects-draft,3,64,Victoria Royals,WHL
+Nicholas Fascia,Penn State,12,D,169:54:00,1:12,39:01:00,-,-3,-,1,2,3,29,13,2005,2005-04-28,NA,NA,NA,NA,NA,NA,NA
+Nick Bogas,USNTDP U18,7,D,108:54:00,10:39,9:44,-,-52,-,-,-,-,13,5,2008,2008-07-23,914134,2024,ohl-priority-selection,11,206,Sarnia Sting,OHL
+Noah Powell,Arizona State,9,F,87:32:00,8:39,-,0.11,-59,1,-,-,1,10,6,2005,2005-02-02,NA,NA,NA,NA,NA,NA,NA
+Noah Urness,St. Cloud State,12,F,169:12:00,34:27:00,0:19,0.81,23,3,2,1,6,44,26,2005,2005-12-01,NA,NA,NA,NA,NA,NA,NA
+Nolan Roed,St. Cloud State,12,F,203:46:00,38:25:00,14:17,0.73,14,2,4,2,8,36,19,2005,2005-10-25,NA,NA,NA,NA,NA,NA,NA
+Oliver Josephson,North Dakota,11,F,163:42:00,18:56,20:35,0.85,-20,2,4,1,7,16,7,2006,2006-07-22,NA,NA,NA,NA,NA,NA,NA
+Oliver Tulk,Wisconsin,11,F,173:23:00,28:20:00,0:50,0.44,49,1,1,5,7,32,17,2005,2005-01-19,638602,2020,whl-prospects-draft,1,12,Calgary Hitmen,WHL
+Oscar Karlsson,Bemidji State,1,F,6:30,-,-,-,1,-,-,-,-,2,-,2005,2005-07-18,NA,NA,NA,NA,NA,NA,NA
+Owen Beckner,Colorado College,10,F,185:35:00,39:40:00,4:56,2.01,89,6,4,2,12,48,27,2005,2005-02-27,603592,2020,whl-prospects-draft,7,137,Regina Pats,WHL
+Parker Trottier,USNTDP U18,7,F,108:35:00,10:21,11:35,0.1,-50,1,-,-,1,10,7,2008,2008-03-13,884281,2023,whl-us-prospect-draft,1,12,Regina Pats,WHL
+Patrick Murphy,Stonehill,11,F,167:24:00,37:16:00,0:11,1.14,49,2,1,-,3,79,43,2005,2005-12-01,706035,2022,qmjhl-american-draft,1,16,Saint John Sea Dogs,QMJHL
+Paul Fischer,Notre Dame,11,D,232:59:00,36:33:00,25:32:00,0.84,40,2,4,2,8,44,20,2005,2005-01-30,NA,NA,NA,NA,NA,NA,NA
+Peter Cisar,Northern Michigan,4,F,47:26:00,3:25,2:44,0.09,-31,1,1,-,2,4,2,2005,2005-03-30,NA,NA,NA,NA,NA,NA,NA
+Peyton Nelson,Denver,2,F,11:10,0:00,1:36,0.04,-,1,-,-,1,2,1,2005,2005-01-17,NA,NA,NA,NA,NA,NA,NA
+Philippe Blais-Savoie,Colorado College,2,D,43:25:00,3:49,8:26,0.56,6,1,-,-,1,10,7,2005,2005-06-10,618648,2020,whl-us-prospect-draft,1,7,Vancouver Giants,WHL
+Porter Martone,Michigan State,9,F,147:17:00,28:07:00,0:19,2.67,71,5,5,3,13,44,18,2006,2006-10-26,726243,2022,ohl-priority-selection,1,5,Sarnia Sting,OHL
+Quinn Mantei,Providence,9,D,170:48:00,14:09,27:08:00,-,7,-,2,-,2,33,8,2005,2005-04-23,603571,2020,whl-prospects-draft,1,13,Brandon Wheat Kings,WHL
+Quinn McCall,Holy Cross,11,D,145:52:00,9:30,1:17,-,52,-,2,1,3,25,12,2005,2005-01-12,NA,NA,NA,NA,NA,NA,NA
+Rasmus Svartstrom,St. Lawrence,10,F,148:40:00,27:14:00,-,1.71,-14,3,-,-,3,37,18,2005,2005-11-24,NA,NA,NA,NA,NA,NA,NA
+Reid Andresen,Michigan Tech,10,D,126:56:00,18:50,0:00,0.21,15,1,2,2,5,16,7,2005,2005-04-29,603574,2020,whl-prospects-draft,1,11,Medicine Hat Tigers,WHL
+Reid Daavettila,Michigan Tech,5,F,54:11:00,0:09,5:36,-,1,-,-,1,1,8,6,2005,2005-05-04,760523,2021,ohl-priority-selection,9,175,Saginaw Spirit,OHL
+Reid Morich,Minnesota State,9,F,142:25:00,23:03,-,-,-12,-,1,1,2,9,3,2005,2005-04-11,NA,NA,NA,NA,NA,NA,NA
+Reid Varkonyi,Denver,11,F,110:29:00,5:52,15:57,-,32,-,3,1,4,26,19,2006,2006-01-15,597838,2021,whl-prospects-draft,3,59,Portland Winterhawks,WHL
+Remi Gelinas,Clarkson,10,F,130:21:00,27:42:00,0:48,0.23,-5,1,1,1,3,15,9,2005,2005-05-25,NA,NA,NA,NA,NA,NA,NA
+Richard Baran,Arizona State,10,D,190:00:00,3:29,37:01:00,-,-33,-,-,1,1,10,3,2005,2005-10-24,NA,NA,NA,NA,NA,NA,NA
+Richard Gallant,Harvard,5,F,80:07:00,7:40,8:20,0.83,7,1,1,-,2,21,11,2007,2007-06-12,748893,2023,qmjhl-american-draft,1,6,Drummondville Voltigeurs,QMJHL
+Robert Cowan,Western Michigan,11,F,157:50:00,40:29:00,0:55,1.24,14,3,3,-,6,42,24,2006,2006-06-12,NA,NA,NA,NA,NA,NA,NA
+Roger McQueen,Providence,9,F,149:59:00,25:12:00,5:52,-,47,-,1,4,5,45,28,2006,2006-10-02,597798,2021,whl-prospects-draft,1,4,Brandon Wheat Kings,WHL
+Ryan Fine,Harvard,2,F,16:46,2:19,-,-,4,-,-,-,-,3,-,2005,2005-03-01,NA,NA,NA,NA,NA,NA,NA
+Ryan Koering,Colorado College,10,D,213:23:00,1:37,27:51:00,0.6,59,1,1,1,3,35,15,2005,2005-02-11,NA,NA,NA,NA,NA,NA,NA
+Ryan MacPherson,New Hampshire,7,F,64:58:00,0:11,-,-,6,-,-,-,-,14,9,2005,2005-03-02,613081,2021,ohl-priority-selection,9,171,Ottawa 67's,OHL
+Ryan Smith,Miami,8,F,118:40:00,17:02,0:04,1.09,15,6,1,1,8,41,24,2005,2005-10-03,535581,2021,ohl-priority-selection,6,108,Ottawa 67's,OHL
+Ryan Zaremba,Minnesota Duluth,11,F,115:33:00,6:11,0:15,0.1,-,1,3,3,7,13,8,2006,2006-03-30,719115,2021,whl-prospects-draft,5,101,Saskatoon Blades,WHL
+Ryder McIntosh,UNLV,2,F,20:30,1:12,-,-,-17,-,-,-,-,1,1,2005,2005-01-01,NA,NA,NA,NA,NA,NA,NA
+Ryder Ritchie,Boston University,12,F,231:34:00,51:36:00,1:14,1.56,16,5,4,2,11,50,27,2006,2006-08-03,617230,2021,whl-prospects-draft,1,14,Prince Albert Raiders,WHL
+Ryker Lee,Michigan State,9,F,135:35:00,29:27:00,0:07,1.07,55,2,1,2,5,60,26,2006,2006-11-08,NA,NA,NA,NA,NA,NA,NA
+Rylan Bonkowski,Minnesota State,4,D,43:31:00,12:48,1:25,-,-1,-,-,-,-,5,2,2006,2006-04-26,687832,2021,whl-prospects-draft,4,71,Seattle Thunderbirds,WHL
+Rylan Brown,Michigan Tech,9,D,132:37:00,15:42,0:10,-,17,-,-,1,1,23,12,2005,2005-01-23,642746,2020,whl-prospects-draft,3,46,Prince George Cougars,WHL
+Rylan Gould,Michigan Tech,6,F,75:24:00,7:31,0:18,0.25,-15,1,-,-,1,3,3,2005,2005-08-05,648206,2020,whl-prospects-draft,2,42,Swift Current Broncos,WHL
+Sacha Boisvert,Boston University,9,F,150:52:00,28:08:00,7:32,0.8,2,1,5,3,9,27,15,2006,2006-03-17,597530,2023,qmjhl-entry-draft,5,88,Shawinigan Cataractes,QMJHL
+Sacha Boisvert,Boston University,9,F,150:52:00,28:08:00,7:32,0.8,2,1,5,3,9,27,15,2006,2006-03-17,597530,2022,qmjhl-entry-draft,1,12,Chicoutimi Saguenéens,QMJHL
+Salvatore Guzzo,Harvard,2,F,18:17,-,1:27,-,14,1,-,-,1,7,4,2005,2005-04-17,NA,NA,NA,NA,NA,NA,NA
+Sam Laurila,North Dakota,8,D,74:30:00,2:25,0:02,-,14,-,1,3,4,9,3,2006,2006-09-02,NA,NA,NA,NA,NA,NA,NA
+Sam LeDrew,St. Lawrence,11,F,182:02:00,38:32:00,-,0.85,-,3,2,2,7,49,25,2005,2005-03-19,641269,2022,qmjhl-entry-draft,7,120,Chicoutimi Saguenéens,QMJHL
+Sam Wathier,USNTDP U18,7,D,93:59:00,0:01,9:01,-,-42,-,-,1,1,5,2,2008,2008-05-17,876134,2024,ohl-priority-selection,5,96,Windsor Spitfires,OHL
+Sammy Nelson,USNTDP U18,7,F,110:46:00,16:14,8:06,0.79,-44,1,1,-,2,32,13,2008,2008-09-19,NA,NA,NA,NA,NA,NA,NA
+Samuel Borschowa,Manitoba,1,D,15:27,0:02,2:59,-,-12,-,-,-,-,1,1,2005,2005-01-21,NA,NA,NA,NA,NA,NA,NA
+Sascha Boumedienne,Boston University,12,D,275:27:00,24:25:00,43:32:00,0.12,40,2,1,1,4,42,17,2007,2007-01-17,NA,NA,NA,NA,NA,NA,NA
+Seamus Latta,Princeton,5,F,60:26:00,1:31,10:36,-,-7,-,-,-,-,12,6,2005,2005-04-08,NA,NA,NA,NA,NA,NA,NA
+Sean Barnhill,Michigan State,9,D,137:47:00,1:17,19:03,-,69,-,1,1,2,19,8,2007,2007-01-08,NA,NA,NA,NA,NA,NA,NA
+Shane Vansaghi,Michigan State,9,F,136:29:00,18:34,18:16,0.57,46,1,-,2,3,29,15,2006,2006-10-11,679523,2022,ohl-priority-selection,8,157,London Knights,OHL
+Tanner Adams,Providence,9,F,117:19:00,11:44,14:14,0.9,21,2,2,1,5,25,12,2005,2005-09-02,NA,NA,NA,NA,NA,NA,NA
+Tanner Henricks,St. Cloud State,7,D,111:11:00,24:32:00,2:37,0.26,32,1,1,2,4,17,13,2006,2006-07-25,NA,NA,NA,NA,NA,NA,NA
+Ted Mallgrave,St. Lawrence,4,D,49:29:00,-,5:03,-,-37,-,-,-,-,3,1,2005,2005-04-26,NA,NA,NA,NA,NA,NA,NA
+Teddy Stiga,Boston College,9,F,178:47:00,27:03:00,9:07,0.75,27,2,2,2,6,47,17,2006,2006-04-05,597621,2022,qmjhl-american-draft,1,4,Val-d'Or Foreurs,QMJHL
+Teddy Townsend,Minnesota,2,F,18:56,0:04,-,-,5,-,-,-,-,5,2,2005,2005-09-02,NA,NA,NA,NA,NA,NA,NA
+Teydon Trembecky,Michigan Tech,10,F,152:18:00,20:24,0:24,0.89,1,6,4,2,12,57,28,2005,2005-05-28,599453,2020,whl-prospects-draft,3,57,Brandon Wheat Kings,WHL
+Thomas Klassek,Rensselaer,11,D,202:44:00,19:03,22:58,0.24,-40,2,-,3,5,33,16,2005,2005-02-18,NA,NA,NA,NA,NA,NA,NA
+Thomas Molson,Yale,3,F,45:22:00,7:37,-,-,-3,-,-,1,1,4,1,2005,2005-01-05,NA,NA,NA,NA,NA,NA,NA
+Tobias Pitka,Northern Michigan,12,F,191:34:00,21:51,21:56,0.64,-74,3,2,1,6,34,19,2006,2006-04-28,NA,NA,NA,NA,NA,NA,NA
+Tom Leppa,Michigan Tech,10,F,126:28:00,0:12,22:24,0.13,-2,1,2,2,5,10,7,2005,2005-07-31,NA,NA,NA,NA,NA,NA,NA
+Tomas Mrsic,Colorado College,10,F,144:25:00,28:52:00,0:00,0.38,48,2,2,-,4,54,30,2006,2006-02-26,597551,2021,whl-prospects-draft,1,8,Medicine Hat Tigers,WHL
+Tory Pitner,Denver,1,D,14:50,-,1:09,-,12,-,1,-,1,5,4,2006,2006-03-06,679641,2021,whl-us-prospect-draft,1,17,Edmonton Oil Kings,WHL
+Ty Hanson,Minnesota Duluth,12,D,282:35:00,41:28:00,36:41:00,0.84,23,3,5,4,12,61,35,2005,2005-04-21,NA,NA,NA,NA,NA,NA,NA
+Ty Henricks,Western Michigan,11,F,154:22:00,36:56:00,0:02,0.52,49,3,3,1,7,48,32,2005,2005-06-28,640302,2020,whl-us-prospect-draft,2,28,Brandon Wheat Kings,WHL
+Tyler Borgula,Quinnipiac,9,F,108:52:00,7:18,-,-,58,-,1,1,2,40,19,2005,2005-10-06,NA,NA,NA,NA,NA,NA,NA
+Tyler Chan,Simon Fraser,6,F,87:16:00,3:40,14:37,0.67,-15,2,-,-,2,15,12,2005,2005-01-23,643359,2020,whl-prospects-draft,5,100,Spokane Chiefs,WHL
+Tyler Martyniuk,USNTDP U18,7,D,94:13:00,0:13,14:38,-,-41,-,-,-,-,16,5,2008,2008-12-31,914175,2024,ohl-priority-selection,6,117,Saginaw Spirit,OHL
+Vaclav Nestrasil,UMass Minuteme,11,F,207:57:00,35:27:00,12:27,2.83,-19,7,3,3,13,54,33,2007,2007-04-06,NA,NA,NA,NA,NA,NA,NA
+Vasily Zelenov,Wisconsin,10,F,102:49:00,0:06,0:03,0.2,51,1,3,1,5,14,7,2006,2006-02-02,NA,NA,NA,NA,NA,NA,NA
+Victor Plante,USNTDP U18,7,F,113:53:00,17:13,3:39,0.12,-46,1,1,1,3,14,8,2008,2008-03-10,NA,NA,NA,NA,NA,NA,NA
+Will Felicio,Union,9,D,160:28:00,25:30:00,0:16,-,86,-,1,1,2,47,16,2006,2006-05-19,597647,2022,qmjhl-entry-draft,11,196,Saint John Sea Dogs,QMJHL
+Will Skahan,Boston College,9,D,142:03:00,0:08,22:00,-,8,-,-,-,-,25,9,2006,2006-05-14,597634,2021,whl-us-prospect-draft,2,26,Calgary Hitmen,WHL
+Will Vote,Boston College,9,F,137:24:00,15:11,8:09,0.4,34,2,1,2,5,20,12,2005,2005-02-22,694054,2021,qmjhl-american-draft,1,10,Drummondville Voltigeurs,QMJHL
+Will Zellers,North Dakota,11,F,182:20:00,38:10:00,-,1.21,42,5,2,2,9,57,33,2006,2006-04-04,NA,NA,NA,NA,NA,NA,NA
+William Belle,Notre Dame,11,F,99:11:00,0:44,6:01,0.11,-16,1,1,-,2,22,9,2007,2007-01-14,577004,2022,whl-us-prospect-draft,2,26,Saskatoon Blades,WHL
+William Horcoff,Michigan,2,F,31:12:00,7:24,-,-,-5,1,-,-,1,4,3,2007,2007-01-23,576967,2023,ohl-priority-selection,5,98,Saginaw Spirit,OHL
+William Manchuso,USNTDP U18,2,F,18:31,-,-,-,-13,-,-,-,-,3,2,2008,2008-01-08,NA,NA,NA,NA,NA,NA,NA
+William Moore,Boston College,9,F,132:40:00,17:16,-,0.41,56,2,1,1,4,21,14,2007,2007-03-24,620111,2023,ohl-priority-selection,1,18,London Knights,OHL
+William Whitelaw,Western Michigan,11,F,196:58:00,46:55:00,21:55,2.5,89,6,1,2,9,99,51,2005,2005-02-05,NA,NA,NA,NA,NA,NA,NA
+Wilson Bjorck,Colorado College,7,F,104:42:00,17:16,-,0.3,40,1,2,1,4,31,15,2006,2006-01-13,NA,NA,NA,NA,NA,NA,NA
+Xavier Veilleux,Cornell,6,D,138:18:00,14:57,9:11,0.08,27,1,-,1,2,32,13,2006,2006-05-23,719775,2023,qmjhl-entry-draft,9,160,Québec Remparts,QMJHL
+Xavier Veilleux,Cornell,6,D,138:18:00,14:57,9:11,0.08,27,1,-,1,2,32,13,2006,2006-05-23,719775,2022,qmjhl-entry-draft,1,16,Chicoutimi Saguenéens,QMJHL
+Zach Schulz,Wisconsin,7,D,108:55:00,0:03,15:48,-,1,-,2,-,2,12,4,2005,2005-06-14,603138,2021,ohl-priority-selection,6,112,Niagara IceDogs,OHL
+Zachary Nehring,Western Michigan,11,F,180:23:00,33:18:00,11:24,1.23,71,2,2,4,8,42,23,2005,2005-03-07,623033,2020,whl-us-prospect-draft,1,17,Brandon Wheat Kings,WHL
+Zack Sharp,Western Michigan,9,D,164:29:00,2:28,14:32,0.28,84,2,2,1,5,31,22,2005,2005-03-29,NA,NA,NA,NA,NA,NA,NA

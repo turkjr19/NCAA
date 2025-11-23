@@ -1,0 +1,348 @@
+player,dob,status,NCAA_team,league,ncaa_seaon,pos,s_c,ht,wt,agent,hometown,games_played,toi/gp,time_on_ice,power_play_time,short_handed_time,corsi,goals,first_assist,second_assist,points,pts/gp,shots,shots_on_goal,eliteID,draftYear,draftType,round,overall,draftTeam,draftLeague
+Porter Martone,2006-10-26,Brm,Michigan State,BigTen,Fr.,RW,R,6.03,204,Paul Capizzano  (647) 710-5005,"Peterborough, ON",13,14.58,189.57,36:04,00:21,128,8,6,2,16,1.23,46,25,726243,2022,ohl-priority-selection,1,5,Sarnia Sting,OHL
+Tory Pitner,2006-03-06,Edm,Denver,NCHC,So.,RD,R,6.00.5,180,Michael O'Rafferty  1 (250) 809-4281,"El Cerrito, CA",1,13.67,13.67,-,01:09,12,-,1,-,1,1,5,4,679641,2021,whl-us-prospect-draft,1,17,Edmonton Oil Kings,WHL
+Max Plante,2006-02-20,OPFA,Minnesota Duluth,NCHC,So.,LW,L,5.11,177,NA,"Hermantown, MN",16,14.4,230.48,52:44,36:50,93,7,5,4,16,1,68,41,NA,NA,NA,NA,NA,NA,NA
+Miguel Marques,2006-03-08,LB,Maine,H.E.,Fr.,RW,R,5.11,178,Scott Bonner  1 (604) 999-1089,NA,14,11.49,160.85,37:46,-,71,6,4,2,12,0.86,29,14,692787,2021,whl-prospects-draft,1,10,Lethbridge Hurricanes,WHL
+Adam Valentini,2008-04-11,Kit,Michigan,BigTen,Fr.,C,L,5.09.25*,190,Darren Ferris  (416) 200-1234,"Toronto, ON",6,12.17,73,24:17,-,7,-,2,3,5,0.83,22,11,628138,2024,ohl-priority-selection,1,13,Mississauga Steelheads,OHL
+Teydon Trembecky,2005-04-28,Vic,Michigan Tech,CCHA,Fr.,LW,L,5.11,181,NA,"Sherwood Park, AB",11,12.24,134.67,20:24,00:25,2,3,4,2,9,0.82,44,23,NA,NA,NA,NA,NA,NA,NA
+Charlie Cerrato,2005-03-10,FA,Penn State,BigTen,So.,C,L,5.11,186,Eddie Mio,"Fallston, MD",16,11.99,191.77,83:15,14:19,74,3,8,2,13,0.81,39,24,535580,2021,ohl-priority-selection,8,148,London Knights,OHL
+Justin Poirier,2006-09-04,BC,Maine,H.E.,Fr.,RW,R,5.07.25,185,Marc Lavigne  1 (514) 652-6789,"Valleyfield, QC",15,13.43,201.5,53:02,00:00,18,7,4,1,12,0.8,74,42,597533,2022,qmjhl-entry-draft,1,4,Baie-Comeau Drakkar,QMJHL
+Sacha Boisvert,2006-03-17,Sha,Boston University,H.E.,So.,C,L,6.02,183,Jonathan Lachance  1 418-998-9821,"Trois-Rivières, QC",10,13.04,130.4,31:36,07:32,1,-,5,3,8,0.8,25,14,597530,2023,qmjhl-entry-draft,5,88,Shawinigan Cataractes,QMJHL
+Sacha Boisvert,2006-03-17,Sha,Boston University,H.E.,So.,C,L,6.02,183,Jonathan Lachance  1 418-998-9821,"Trois-Rivières, QC",10,13.04,130.4,31:36,07:32,1,-,5,3,8,0.8,25,14,597530,2022,qmjhl-entry-draft,1,12,Chicoutimi Saguen√©ens,QMJHL
+Jayden Perron,2005-01-11,NE,Michigan,BigTen,Jr.,C,R,5.09,166,Mike Chiasson  1 (702) 301-8453,NA,16,11.64,186.32,41:12,00:03,68,4,6,2,12,0.75,50,26,648248,2020,whl-prospects-draft,2,23,Portland Winterhawks,WHL
+Cole Hutson,2006-06-28,Kgn,Boston University,H.E.,So.,LD,L,5.10.5,165,Ryan Barnes  (248) 234-2248,"Alpine, NJ",15,19.65,294.8,65:36,35:16,45,7,2,2,11,0.73,86,50,597819,2022,ohl-priority-selection,15,299,Kingston Frontenacs,OHL
+Ryan Smith,2005-10-03,NE,Miami,NCHC,NA,RW,R,5.09.5,180,NA,"Pendleton, NY",11,12.5,137.53,27:53,00:04,5,6,1,1,8,0.73,46,25,535581,2021,ohl-priority-selection,6,108,Ottawa 67's,OHL
+Owen Beckner,2005-02-27,NE,Colorado College,NCHC,So.,C,L,6.01.5,175,Daren Hermiston  1 (310) 407-0200,NA,14,14.65,205.1,49:13,06:05,97,4,5,1,10,0.71,46,26,603592,2020,whl-prospects-draft,7,137,Regina Pats,WHL
+Roger McQueen,2006-10-02,Brnd,Providence,H.E.,Fr.,C,R,6.05.25,198,Jason Davidson  1 (306) 821-7911,"Saskatoon, Sask.",13,13.71,178.23,39:03,06:55,98,4,2,3,9,0.69,60,46,597798,2021,whl-prospects-draft,1,4,Brandon Wheat Kings,WHL
+William Whitelaw,2005-02-05,NE,Western Michigan,NCHC,Jr.,RW,R,5.09,175,Pete Rutili  1 (312) 952-1115,"Rosemount, MN",15,11.84,177.65,62:25,26:47,103,6,2,2,10,0.67,61,35,NA,NA,NA,NA,NA,NA,NA
+Vaclav Nestrasil,2007-04-06,Regn,UMass Amherst,H.E.,Fr.,RW,R,6.05.5,185,Matt Keator  781-771-7565,"Praha, Czechia",15,14.98,224.67,51:22,13:25,-65,4,3,3,10,0.67,47,29,NA,NA,NA,NA,NA,NA,NA
+Drew Fortescue,2005-04-28,Kit,Boston College,H.E.,Jr.,LD,L,6.01,176,Jerome Buckley  1 (617) 645-3511,"Nyack, NY",13,17.25,224.23,07:47,30:49,81,3,4,1,8,0.62,42,18,599415,2021,ohl-priority-selection,12,222,Kitchener Rangers,OHL
+James Hagens,2006-11-03,Ldn,Boston College,H.E.,So.,C,L,5.10.5,186,John Osei-Tutu,"Hauppauge, NY",13,16.79,218.3,37:07,13:07,72,5,2,1,8,0.62,65,40,597747,2022,ohl-priority-selection,6,117,London Knights,OHL
+Jayson Shaugabay,2005-04-05,NE,Minnesota Duluth,NCHC,So.,LW,R,5.09.25,164,Max Giese  1 (608) 295-3725,"Warroad, MN",16,14.09,225.42,53:42,05:11,103,4,4,2,10,0.62,29,14,664653,2020,whl-us-prospect-draft,1,6,Winnipeg Ice,WHL
+Dean Letourneau,2006-02-21,OS,Boston College,H.E.,So.,C,R,6.06.5,214,Randy Robitaille  1 613-327-5030,"Braeside, ON",13,13.41,174.38,23:29,13:05,88,3,3,2,8,0.62,57,37,597680,2022,ohl-priority-selection,9,174,Owen Sound Attack,OHL
+Oliver Tulk,2005-01-19,Cgy,Wisconsin,BigTen,Fr.,C,R,5.08,174,Jonah Boston  1 250-639-1614,"Gibsons, BC",15,13.48,202.15,36:47,00:50,14,2,1,6,9,0.6,33,19,638602,2020,whl-prospects-draft,1,12,Calgary Hitmen,WHL
+Blake Montgomery,2005-05-04,Ldn,Wisconsin,BigTen,Fr.,LW,L,6.04,187,NA,"Bowie, MD",15,12.99,194.87,19:16,00:03,15,6,1,2,9,0.6,41,26,675715,2021,ohl-priority-selection,9,176,London Knights,OHL
+James Reeder,2005-10-06,NE,Denver,NCHC,So.,C,R,5.10,168,Kevin Magnuson  1 (847) 372-0755,"Glenview, IL",15,13.92,208.73,43:05,08:39,123,3,2,4,9,0.6,35,22,NA,NA,NA,NA,NA,NA,NA
+Clarke Caswell,2006-02-02,SC,Denver,NCHC,Fr.,LW,L,5.11,178,Mike Chiasson  1 (702) 301-8453,"Brandon, MB",15,13.23,198.47,48:19,08:33,65,2,2,5,9,0.6,32,19,597712,2021,whl-prospects-draft,1,6,Swift Current Broncos,WHL
+Ethan Wyttenbach,2007-02-10,Fli,Quinnipiac,ECAC,Fr.,LW,R,5.09.25,180,John Osei-Tutu,"Roslyn, NY",14,11.65,163.1,45:30,00:47,12,2,5,1,8,0.57,35,15,577042,2025,ohl-priority-selection,4,79,Flint Firebirds,OHL
+Ty Hanson,2005-04-21,NE,Minnesota Duluth,NCHC,So.,RD,R,5.09,182,Ben Weiand  1 (651) 308-5510,"Hermantown, MN",16,17.49,279.8,55:24,48:20,33,5,3,1,9,0.56,59,35,NA,NA,NA,NA,NA,NA,NA
+Dakoda Rheaume-Mullen,2006-12-18,Sar,Michigan,BigTen,So.,LD,L,5.11.75,178,Matt Williams  1 (248) 978-7538,"Northville, MI",16,15.27,244.32,39:17,11:14,-30,2,2,5,9,0.56,39,15,NA,NA,NA,NA,NA,NA,NA
+Michael Hage,2006-04-14,Sby,Michigan,BigTen,So.,C,R,6.00.75,188,Matt Williams  1 (248) 978-7538,"Mississauga, ON",16,12.27,196.28,62:47,00:31,16,5,4,-,9,0.56,53,31,597678,2022,ohl-priority-selection,1,9,Kitchener Rangers,OHL
+Ethan Hay,2005-01-15,FA,Miami,NCHC,Fr.,C,L,6.00.5,195,Vladimir Spektor  1 206-331-8833,"Waterloo, ON",11,11.33,124.63,20:29,39:01,-11,1,3,2,6,0.55,10,8,726360,2021,ohl-priority-selection,3,46,Flint Firebirds,OHL
+Luke Osburn,2006-09-09,FA,Wisconsin,BigTen,Fr.,LD,L,6.01,182,Ryan Ballard  1 (248) 990-4602,"Plymouth, MI",11,17.26,189.87,13:52,05:14,103,2,2,2,6,0.55,49,29,NA,NA,NA,NA,NA,NA,NA
+Cole Eiserman,2006-08-29,Mon,Boston University,H.E.,So.,LW,L,5.11.75,197,Brian Bartlett  1 (585) 737-5341,"Newburyport, MA",11,15.01,165.15,48:52,00:12,38,3,1,2,6,0.55,59,27,597619,2022,qmjhl-american-draft,1,7,Moncton Wildcats,QMJHL
+Justin Stupka,2005-03-15,NE,Miami,NCHC,Fr.,C,R,6.01.75,213,NA,"Pittsburgh, PA",11,12.36,135.95,01:01,19:28,-30,3,2,1,6,0.55,20,10,NA,NA,NA,NA,NA,NA,NA
+Luka Radivojevic,2007-01-03,Char,Boston College,H.E.,NA,RD,R,5.09.25,165,Marcus Isaksson  70 865 8100,"Edina, MN",13,14.94,194.27,17:44,02:05,77,-,2,5,7,0.54,36,16,NA,NA,NA,NA,NA,NA,NA
+Ryker Lee,2006-11-08,FA,Michigan State,BigTen,Fr.,RW,R,6.00.25,185,Scott Bartlett  1 585-383-1967,"Wilmette, IL",13,11.91,154.87,37:53,00:07,57,5,1,1,7,0.54,56,29,NA,NA,NA,NA,NA,NA,NA
+Zack Sharp,2005-03-29,NE,Western Michigan,NCHC,So.,LD,L,6.00.75,180,Pete Rutili  1 (312) 952-1115,"Naperville, IL",13,16.53,214.88,04:28,25:11,104,2,3,2,7,0.54,40,27,NA,NA,NA,NA,NA,NA,NA
+Eric Jamieson,2005-07-15,Eve,Denver,NCHC,Fr.,LD,L,6.02.5,199,NA,"Calgary, AB",15,16.42,246.23,06:48,28:15,20,5,1,2,8,0.53,69,31,670790,2020,whl-prospects-draft,9,195,Everett Silvertips,WHL
+Ryder Ritchie,2006-08-03,MH,Boston University,H.E.,Fr.,RW,R,6.00.25,177,Mike Chiasson  1 (702) 301-8453,"Kelowna, BC",15,15.03,225.45,63:13,01:25,23,3,3,2,8,0.53,44,22,617230,2021,whl-prospects-draft,1,14,Prince Albert Raiders,WHL
+Hagen Burrows,2005-10-13,NE,Denver,NCHC,So.,RW,R,6.02.25,177,Tobin Wright  1 (314)409-3397,"Long Lake, MN",15,10.98,164.75,08:34,00:10,24,2,4,2,8,0.53,30,20,NA,NA,NA,NA,NA,NA,NA
+Ty Henricks,2005-06-28,NE,Western Michigan,NCHC,So.,LW,L,6.03.5,215,Allan Walsh  1 (310) 493-3316,"Woodbury, MN",15,10.8,161.93,51:34,00:02,62,4,3,1,8,0.53,43,26,640302,2020,whl-us-prospect-draft,2,28,Brandon Wheat Kings,WHL
+Robert Cowan,2006-06-12,OPFA,Western Michigan,NCHC,Fr.,RW,R,5.10.5,176,Patrick Borer  1 (763) 528-0267,NA,15,10.08,151.27,53:55,00:55,17,4,4,-,8,0.53,39,22,NA,NA,NA,NA,NA,NA,NA
+Caton Ryan,2006-06-25,FA,Cornell,ECAC,Fr.,C,L,5.11.5,187,Peter MacTavish  (613) 286-4367,"Kanata, ON",10,11.81,118.12,20:48,00:01,26,3,2,-,5,0.5,33,20,716342,2022,ohl-priority-selection,5,90,Ottawa 67's,OHL
+Heikki Ruohonen,2006-06-19,Kit,Harvard,ECAC,Fr.,C,L,6.01.5,205,Juha Ylonen  1 (416) 907-9801,"Helsinki, Finland",8,14.04,112.32,13:07,12:55,-23,1,-,3,4,0.5,17,8,NA,NA,NA,NA,NA,NA,NA
+Peter Cisar,2005-03-30,NE,Northern Michigan,CCHA,Fr.,LW,L,5.11.75,182,NA,"Bratislava, Slovakia",4,10.32,41.27,03:25,02:44,-31,1,1,-,2,0.5,4,2,NA,NA,NA,NA,NA,NA,NA
+Giovanni DiGiulian,2005-09-25,NE,Cornell,ECAC,Fr.,C,R,5.11,178,NA,"South Burlington, VT",10,11.16,111.6,15:53,-,17,5,-,-,5,0.5,27,15,NA,NA,NA,NA,NA,NA,NA
+Griffin Erdman,2005-02-10,NE,Northeastern,H.E.,So.,LW,L,5.09.25,186,Scott Norton  1 (312) 330-0329,"Wilmington, DE",12,9.47,113.6,00:06,28:04,-5,1,2,3,6,0.5,14,5,NA,NA,NA,NA,NA,NA,NA
+Beckett Hendrickson,2005-06-24,NE,Minnesota,BigTen,So.,LW,L,6.01.5,175,Matt Williams  1 (248) 978-7538,"Minnetonka, MN",16,13.77,220.32,26:44,08:19,-14,3,3,2,8,0.5,37,22,664613,2020,whl-us-prospect-draft,2,39,Winnipeg Ice,WHL
+Jacob Jastrzebski,2005-07-27,NE,Augustana,CCHA,Fr.,C,L,5.11.25,191,NA,"Chicago, IL",12,14.1,169.17,33:21,26:10,-27,2,2,2,6,0.5,19,14,NA,NA,NA,NA,NA,NA,NA
+Cooper Pierson,2005-01-06,NE,St. Lawrence,ECAC,Fr.,C,R,5.07.75,174,Shawn Hunwick  1 586.822.0670,"Zionsville, IN",14,11.62,162.63,45:27,03:26,-31,1,3,3,7,0.5,26,12,NA,NA,NA,NA,NA,NA,NA
+Hunter Ramos,2005-05-09,NE,Lake Superior State,CCHA,NA,LW,L,5.08.75,160,NA,"Fort Wayne, IN",16,13.13,210.12,19:25,00:18,-48,5,3,-,8,0.5,35,22,NA,NA,NA,NA,NA,NA,NA
+Anselmo Rego,2005-06-01,NE,Lindenwood,D1Ind,NA,RW,R,5.07.75,183,John Bostock  1 (401) 471-6444,"Brampton, ON",8,8.55,68.37,03:01,04:00,18,4,-,-,4,0.5,16,10,535654,2021,ohl-priority-selection,8,145,Niagara IceDogs,OHL
+Ryan Zaremba,2006-03-30,OPFA,Minnesota Duluth,NCHC,Fr.,C,L,5.09,178,Scott Bartlett  1 585-383-1967,NA,14,9.85,137.85,06:11,00:15,-13,-,4,3,7,0.5,13,8,719115,2021,whl-prospects-draft,5,101,Saskatoon Blades,WHL
+Lucas Van Vliet,2006-01-25,Sar,St Thomas,CCHA,NA,C,L,6.01.5,177,Kevin Magnuson  1 (847) 372-0755,"Livonia, MI",12,13.69,164.22,41:08,11:54,1,-,4,2,6,0.5,29,16,597851,2022,ohl-priority-selection,15,288,Sarnia Sting,OHL
+Teddy Stiga,2006-04-05,VDO,Boston College,H.E.,So.,C,L,5.10,178,Matt Keator  781-771-7565,"Sudbury, MA",12,15.06,180.75,35:02,16:33,44,1,4,1,6,0.5,44,15,597621,2022,qmjhl-american-draft,1,4,Val-d'Or Foreurs,QMJHL
+Cole Reschny,2007-04-06,Vic,North Dakota,NCHC,Fr.,C,L,5.10.75,180,Scott Bonner  1 (604) 999-1089,"Macklin, SK",14,13.19,184.67,51:39,20:31,29,2,5,-,7,0.5,28,18,577070,2022,whl-prospects-draft,1,3,Victoria Royals,WHL
+Logan Sawyer,2006-05-06,Erie,Providence,H.E.,So.,C,L,6.01,173,Daren Hermiston  1 (310) 407-0200,"Calgary, AB",13,13.11,170.43,34:00,00:14,59,4,2,-,6,0.46,59,32,577189,2022,ohl-priority-selection,2,41,Erie Otters,OHL
+Austin Burnevik,2005-01-03,NE,St. Cloud State,NCHC,So.,RW,L,6.03.5,195,NA,"Ham Lake, MN",13,11.03,143.4,53:33,03:04,9,4,-,2,6,0.46,49,23,NA,NA,NA,NA,NA,NA,NA
+Logan Hensler,2006-10-14,TC,Wisconsin,BigTen,So.,RD,R,6.02.5,198,Scott Bartlett  1 585-383-1967,"Woodbury, MN",13,14.62,190.1,26:33,00:43,29,3,2,1,6,0.46,39,16,NA,NA,NA,NA,NA,NA,NA
+Gavin McKenna,2007-12-20,MH,Penn State,BigTen,Fr.,LW,L,5.11,162,Matt Williams  1 (248) 978-7538,"Whitehorse, YT",16,14.67,234.72,100:06,12:20,55,2,3,2,7,0.44,65,35,576982,2022,whl-prospects-draft,1,1,Medicine Hat Tigers,WHL
+Javon Moore,2005-12-07,NE,Minnesota,BigTen,Fr.,LW,L,6.04.5,202,Ben Hankinson  1 (612) 860-0084,NA,16,12.9,206.48,04:15,13:17,-37,2,3,2,7,0.44,35,16,NA,NA,NA,NA,NA,NA,NA
+Asher Barnett,2007-05-16,Ott,Michigan,BigTen,Fr.,LD,L,6.00.5,200,Matt Williams  1 (248) 978-7538,"Glencoe, IL",16,13.63,218.12,00:01,43:08,31,-,2,5,7,0.44,41,17,577011,2023,ohl-priority-selection,8,162,Ottawa 67's,OHL
+Cole McKinney,2007-03-16,Ott,Michigan,BigTen,Fr.,C,R,6.00,200,Matt Williams  1 (248) 978-7538,"Lake Forest, IL",16,12.45,199.12,24:00,22:18,84,4,2,1,7,0.44,37,16,577022,2023,ohl-priority-selection,7,142,Ottawa 67's,OHL
+Lukas Peterson,2006-02-15,FA,Maine,H.E.,Fr.,RD,R,5.08.5,167,NA,"Waldwick, NJ",14,12.5,175.05,27:57,02:00,44,-,3,3,6,0.43,25,8,NA,NA,NA,NA,NA,NA,NA
+Ethan Gardula,2005-02-28,NE,Connecticut,H.E.,So.,LW,L,6.00.5,185,Matt Keator  781-771-7565,"Princeton, MA",14,10.96,153.37,24:20,-,7,4,1,1,6,0.43,28,22,603025,2021,qmjhl-american-draft,1,18,Charlottetown Islanders,QMJHL
+Rasmus Svartstrom,2005-11-24,NE,St. Lawrence,ECAC,Fr.,RW,L,6.03.5,195,NA,NA,14,12.26,171.7,43:48,00:13,-8,4,2,-,6,0.43,37,20,NA,NA,NA,NA,NA,NA,NA
+Mason Moe,2007-03-26,OPFA,Minnesota,BigTen,Fr.,C,L,6.01.25,192,Eddie Ward  1 (678) 428-1237,"Eden Prairie, MN",14,12.16,170.2,06:47,-,-40,4,2,-,6,0.43,24,16,NA,NA,NA,NA,NA,NA,NA
+Will Zellers,2006-04-04,OPFA,North Dakota,NCHC,Fr.,LW,L,5.11,169,Tobin Wright  1 (314)409-3397,"Maple Grove, MN",14,13.82,193.47,44:05,00:14,51,3,1,2,6,0.43,48,25,NA,NA,NA,NA,NA,NA,NA
+Jeremy Loranger,2007-06-15,Sha,Nebraska Omaha,NCHC,Fr.,RW,R,5.09,161,Charles-Olivier Roussel  1 (310) 407-0200,NA,7,10.21,71.47,19:13,00:49,-29,-,-,3,3,0.43,16,2,NA,NA,NA,NA,NA,NA,NA
+Hunter Anderson,2005-04-28,NE,Minnesota Duluth,NCHC,Fr.,LW,L,5.09.5,193,NA,"Los Angeles, CA",12,10.1,121.15,04:00,-,-16,2,2,1,5,0.42,13,6,698050,2020,whl-us-prospect-draft,1,11,Calgary Hitmen,WHL
+Amine Hajibi,2005-05-04,NE,Northeastern,H.E.,Fr.,LW,L,6.00.75,185,Jonathan Lachance  1 418-998-9821,"Ottawa, Ont.",12,13.11,157.37,19:44,-,-30,2,1,2,5,0.42,37,21,639918,2022,qmjhl-entry-draft,14,249,Sherbrooke Phoenix,QMJHL
+Elias Jansson,2005-04-13,NE,Michigan Tech,CCHA,So.,RW,L,6.00,183,Juha Ylonen  1 (416) 907-9801,"Oulu, Finland",12,13.57,162.83,21:29,05:08,46,2,1,2,5,0.42,31,15,NA,NA,NA,NA,NA,NA,NA
+Giacomo Martino,2005-04-29,NE,Northeastern,H.E.,Fr.,LW,L,5.10.75,185,Paul Capizzano  (647) 710-5005,"Toronto, ON",12,13.98,167.75,32:29,-,-76,3,2,-,5,0.42,22,10,726425,2021,ohl-priority-selection,7,134,Niagara IceDogs,OHL
+Tobias Pitka,2006-04-28,NE,Northern Michigan,CCHA,Fr.,C,R,6.04,212,John Osei-Tutu,"Poprad, Slovakia",12,12.31,147.77,21:51,21:56,-74,3,2,-,5,0.42,29,17,NA,NA,NA,NA,NA,NA,NA
+Sam LeDrew,2005-03-19,Chi,St. Lawrence,ECAC,Fr.,RW,R,6.00,179,Vincent Fensore  1 (914) 610-6439,"Stillwater Lake, N.S.",15,12.58,188.77,49:54,-,-35,3,2,1,6,0.4,36,18,641269,2022,qmjhl-entry-draft,7,120,Chicoutimi Saguen√©ens,QMJHL
+Jonathan Castagna,2005-04-20,FA,Cornell,ECAC,Jr.,LW,L,6.02.25,195,Patrick Morris  1 (416) 562-5562,"Etobicoke, ON",10,13.55,135.52,30:57,19:43,61,2,1,1,4,0.4,32,20,535656,2021,ohl-priority-selection,8,158,London Knights,OHL
+Chase Pirtle,2005-03-08,FA,Cornell,ECAC,Fr.,RW,R,6.02.25,179,Sean Coffey,"Far Hills, NJ",5,8.38,41.9,09:48,-,11,1,-,1,2,0.4,4,3,535650,2021,ohl-priority-selection,7,128,Erie Otters,OHL
+Jake Fisher,2005-03-27,NE,Denver,NCHC,So.,C,L,6.01.75,190,Max Giese  1 (608) 295-3725,"Woodbury, MN",15,11.48,172.17,21:42,01:11,38,4,-,2,6,0.4,37,22,NA,NA,NA,NA,NA,NA,NA
+Salvatore Guzzo,2005-04-17,NE,Harvard,ECAC,Jr.,C,R,6.00.25,185,George Bazos  1 (914) 645-9846,"Staten Island, NY",5,8.8,44.02,00:03,05:20,6,2,-,-,2,0.4,10,6,NA,NA,NA,NA,NA,NA,NA
+Jack Kernan,2005-03-30,NE,North Dakota,NCHC,Fr.,RW,R,6.01.25,196,Michael O'Rafferty  1 (250) 809-4281,"Maple Grove, MN",10,10.01,100.07,17:04,01:46,28,2,1,1,4,0.4,32,16,NA,NA,NA,NA,NA,NA,NA
+Ben Merrill,2005-11-04,NE,Boston University,H.E.,Fr.,C,L,6.03.25,201,Matt Keator  781-771-7565,"Hingham, MA",15,11.41,171.08,02:49,19:51,57,2,2,2,6,0.4,29,21,NA,NA,NA,NA,NA,NA,NA
+Filip Sitar,2005-06-29,NE,Rensselaer,ECAC,So.,C,R,5.11,178,NA,"Bled, Slovenia",15,14.89,223.35,50:55,23:03,16,3,2,1,6,0.4,42,22,NA,NA,NA,NA,NA,NA,NA
+Ben Yurchuk,2005-02-19,NE,Merrimack,H.E.,Fr.,C,L,5.08,169,Kevin Magnuson  1 (847) 372-0755,"Randolph, NJ",5,11.13,55.63,01:01,08:43,-22,2,-,-,2,0.4,4,3,NA,NA,NA,NA,NA,NA,NA
+William Moore,2007-03-24,Bar,Boston College,H.E.,Fr.,C,L,6.02.25,180,Eric Faion,"Mississauga, ON",13,13.12,170.58,25:42,00:04,77,2,2,1,5,0.38,32,19,620111,2023,ohl-priority-selection,1,18,London Knights,OHL
+John Mustard,2006-08-16,Bar,Providence,H.E.,So.,C,L,6.01,186,NA,"Oradell, NJ",13,12.57,163.47,34:44,09:28,70,4,1,-,5,0.38,64,45,737981,2024,ohl-priority-selection,13,247,Barrie Colts,OHL
+Aidan Lane,2007-02-04,Brm,Harvard,ECAC,Fr.,RW,R,6.01,193,Ken Hornick  1 905 467 9077,"Mississauga, ON",8,12.87,102.93,12:09,-,-16,3,-,-,3,0.38,29,17,577182,2023,ohl-priority-selection,4,80,Mississauga Steelheads,OHL
+Malcolm Spence,2006-09-22,Erie,Michigan,BigTen,Fr.,LW,L,6.00.75,190,Joe Resnick  1 (416) 917-2074,"Mississauga, ON",16,12.38,198.07,33:59,08:09,60,3,1,2,6,0.38,40,25,617224,2022,ohl-priority-selection,1,2,Erie Otters,OHL
+Matthew Desiderio,2005-08-16,NE,Brown,ECAC,Fr.,LD,L,6.02.5,210,Dan Marshall  1 226-346-4442,"North Caldwell, NJ",8,16.44,131.52,27:37,18:21,-67,1,1,1,3,0.38,21,7,NA,NA,NA,NA,NA,NA,NA
+Brian Nicholas,2005-03-15,NE,Brown,ECAC,So.,C,L,6.00.5,182,Mark Toof  1 (484) 535-0889,"Scarsdale, NY",8,15.21,121.72,30:49,09:33,-53,2,1,-,3,0.38,18,10,NA,NA,NA,NA,NA,NA,NA
+Benjamin Poitras,2005-07-18,NE,Brown,ECAC,So.,RW,R,5.11,180,Jeff Boston  1 (217)898-4526,"Mississauga, ON",8,12.75,101.97,28:50,-,-17,1,1,1,3,0.38,20,12,691530,2021,ohl-priority-selection,5,95,Saginaw Spirit,OHL
+Keaton Verhoeff,2008-06-19,Vic,North Dakota,NCHC,Fr.,RD,R,6.03.5*,208,Scott Bonner  1 (604) 999-1089,"Fort Saskatchewan, AB",13,15.25,198.22,52:05,03:29,51,3,1,1,5,0.38,32,19,878326,2023,whl-prospects-draft,1,4,Victoria Royals,WHL
+Elliott Groenewold,2006-02-04,CB,Quinnipiac,ECAC,So.,LD,L,6.01.5,200,Jonathan Lachance  1 418-998-9821,"Springfield, VT",14,17.61,246.53,02:14,38:37,97,1,-,4,5,0.36,53,17,619045,2022,qmjhl-entry-draft,9,145,Cape Breton Eagles,QMJHL
+Wilson Bjorck,2006-01-13,NE,Colorado College,NCHC,Fr.,C,L,6.00,165,Karl Hellgren,"Stockholm, Sweden",11,13.29,146.22,22:42,-,53,3,-,1,4,0.36,39,19,NA,NA,NA,NA,NA,NA,NA
+Thomas Klassek,2005-02-16,NE,Rensselaer,ECAC,Fr.,LD,L,6.00,187,NA,"Klagenfurt, Austria",14,14.89,208.4,28:05,26:37,-53,2,1,2,5,0.36,33,13,NA,NA,NA,NA,NA,NA,NA
+Tom Leppa,2005-07-31,NE,Michigan Tech,CCHA,So.,C,L,6.00.5,184,Juha Ylonen  1 (416) 907-9801,"Kauniainen, Finland",14,9.96,139.43,05:44,29:11,1,1,2,2,5,0.36,14,8,NA,NA,NA,NA,NA,NA,NA
+Mac Swanson,2006-01-10,OPFA,North Dakota,NCHC,So.,C,L,5.07.5,167,Scott Bartlett  1 585-383-1967,"Anchorage, AK",14,11.76,164.67,37:11,09:51,56,3,1,1,5,0.36,28,17,853221,2021,whl-us-prospect-draft,1,10,Kamloops Blazers,WHL
+Alexandre Blais,2005-11-14,Rim,Connecticut,H.E.,Fr.,LW,L,5.10,165,Marc Purdon  1 (514) 805-7070,NA,14,9.81,137.37,24:44,-,-4,-,4,1,5,0.36,13,8,593697,2021,qmjhl-entry-draft,2,25,Rimouski Oc√©anic,QMJHL
+Brandon Svoboda,2005-02-04,NE,Boston University,H.E.,So.,C,R,6.03,208,Brian Bartlett  1 (585) 737-5341,"State College, PA",15,12.82,192.25,16:00,39:43,15,1,3,1,5,0.33,30,22,705611,2021,ohl-priority-selection,12,233,Flint Firebirds,OHL
+Brendan McMorrow,2006-03-27,OPFA,Denver,NCHC,Fr.,LW,L,5.11.75,180,Jeff Boston  1 (217)898-4526,"Lakeville, MN",12,11.54,138.5,00:29,18:47,-23,1,1,2,4,0.33,19,14,597568,2021,whl-us-prospect-draft,2,29,Spokane Chiefs,WHL
+Matthew Van Blaricom,2006-08-26,OPFA,Michigan Tech,CCHA,Fr.,RW,R,5.11,170,Jeff Helperl  1 (306) 220-6820,"Southey, SK",6,9.58,57.47,00:10,06:16,13,-,1,1,2,0.33,14,6,NA,NA,NA,NA,NA,NA,NA
+Aidan Park,2006-01-06,Cgy,Michigan,BigTen,Fr.,C,R,6.01,188,Max Giese  1 (608) 295-3725,"Playa Vista, CA",16,10.21,163.35,24:48,00:39,49,1,3,1,5,0.31,21,13,671534,2021,whl-us-prospect-draft,1,19,Calgary Hitmen,WHL
+Dax Williams,2005-09-28,Cgy,Holy Cross,AHA,Fr.,LD,L,6.00.25,198,Ron Shepherd  1 403-992-9302,NA,13,12.8,166.43,09:44,01:05,-5,1,-,3,4,0.31,28,8,711643,2020,whl-prospects-draft,6,121,Calgary Hitmen,WHL
+Julius Sumpf,2005-01-11,Mon,Providence,H.E.,Fr.,RW,L,6.01.25,190,Dave Maloney  1 (416) 427-2244,"Munich, Germany",13,11.5,149.5,33:01,30:47,70,2,2,-,4,0.31,46,26,NA,NA,NA,NA,NA,NA,NA
+Tanner Adams,2005-09-02,NE,Providence,H.E.,Jr.,RW,R,5.11,184,John Osei-Tutu,"Northport, NY",13,10.49,136.43,16:11,21:28,19,2,1,1,4,0.31,31,16,NA,NA,NA,NA,NA,NA,NA
+Connor Gengle,2005-12-16,NE,Lindenwood,D1Ind,Fr.,LD,L,5.09,158,NA,"Grand Rapids, MI",13,15.47,201.08,03:33,06:58,45,2,-,2,4,0.31,35,14,NA,NA,NA,NA,NA,NA,NA
+Danny Nelson,2005-08-03,NE,Notre Dame,BigTen,Jr.,C,L,6.03,212,Scott Bartlett  1 585-383-1967,"Maple Grove, MN",13,13.71,178.2,44:11,32:35,48,2,1,1,4,0.31,46,27,NA,NA,NA,NA,NA,NA,NA
+Noah Urness,2005-12-01,NE,St. Cloud State,NCHC,Fr.,C,L,5.10,180,Thomas Lynn  1 (651) 260-9257,NA,13,11.1,144.27,35:57,00:19,16,1,2,1,4,0.31,34,20,NA,NA,NA,NA,NA,NA,NA
+Brodie Ziemer,2006-02-22,OPFA,Minnesota,BigTen,So.,RW,R,5.11,196,Matt Williams  1 (248) 978-7538,"Carver, MN",16,14.39,230.23,52:31,20:15,-45,3,-,2,5,0.31,59,38,705668,2021,whl-us-prospect-draft,2,42,Winnipeg Ice,WHL
+Luke Ashton,2005-01-21,NE,Cornell,ECAC,Fr.,LD,L,6.06.25,231,Joseph Oliver  1 (250) 308-1819,"North Vancouver, BC",10,16.64,166.4,11:50,16:31,36,-,1,2,3,0.3,24,8,643357,2020,whl-prospects-draft,3,50,Red Deer Rebels,WHL
+Bruno Idzan,2006-01-16,NE,Wisconsin,BigTen,NA,LW,L,6.00,195,NA,"Zagreb, Croatia",10,8.64,86.42,21:11,00:03,40,3,-,-,3,0.3,21,15,NA,NA,NA,NA,NA,NA,NA
+David Klee,2005-05-10,NE,North Dakota,NCHC,Fr.,C,L,6.03.25,200,Jeff Boston  1 (217)898-4526,"Syracuse, NY",10,10.83,108.3,02:25,02:21,58,1,2,-,3,0.3,34,15,NA,NA,NA,NA,NA,NA,NA
+Aiden Long,2005-03-13,NE,Cornell,ECAC,Fr.,LW,L,6.02.25,210,Pete Rutili  1 (312) 952-1115,"Whitecourt, AB",10,14.02,140.17,16:26,12:44,23,-,1,2,3,0.3,28,15,739328,2022,ohl-u18-priority-selection,3,45,Sarnia Sting,OHL
+Henry Mews,2006-03-09,Sby,Michigan,BigTen,Fr.,RD,R,6.00.25,189,Randy Robitaille  1 613-327-5030,"Nepean, ON",10,12.72,127.22,33:23,00:11,76,-,1,2,3,0.3,35,19,577193,2022,ohl-priority-selection,1,7,Ottawa 67's,OHL
+Sam Laurila,2006-09-02,Vic,North Dakota,NCHC,Fr.,LD,L,6.01,191,Eddie Ward  1 (678) 428-1237,NA,10,10.08,100.8,02:28,01:22,19,-,1,2,3,0.3,11,4,NA,NA,NA,NA,NA,NA,NA
+Matthew Lansing,2007-02-24,Erie,Quinnipiac,ECAC,Fr.,C,L,6.00,188,Keith McKittrick  978-907-2619,"Tonawanda, NY",14,12.14,170.02,03:13,01:00,22,3,1,-,4,0.29,42,29,750746,2023,ohl-priority-selection,8,144,Erie Otters,OHL
+Cullen Potter,2007-01-10,Fli,Arizona State,NCHC,So.,C,L,5.09.75,172,Ryan Barnes  (248) 234-2248,"Hortonville, WI",14,14.04,196.63,62:58,06:34,16,2,1,1,4,0.29,40,22,577155,2023,ohl-priority-selection,5,93,Flint Firebirds,OHL
+Ryan Koering,2005-02-11,NE,Colorado College,NCHC,So.,LD,L,6.03,188,Eddie Ward  1 (678) 428-1237,"Eden Prairie, MN",14,19.37,271.13,02:01,34:26,70,1,1,2,4,0.29,56,26,NA,NA,NA,NA,NA,NA,NA
+Kaden Shahan,2005-05-24,NE,Connecticut,H.E.,So.,RW,R,5.10.75,168,Ryan Barnes  (248) 234-2248,NA,14,10.63,148.87,28:57,04:24,-18,2,1,1,4,0.29,40,26,NA,NA,NA,NA,NA,NA,NA
+Matthew Buckley,2005-03-21,Osh,Rensselaer,ECAC,Fr.,RW,R,5.10,187,Randy Robitaille  1 613-327-5030,"Ottawa, ON",14,14.46,202.45,41:21,00:12,18,2,2,-,4,0.29,54,37,603428,2021,ohl-priority-selection,2,38,Oshawa Generals,OHL
+John McNelis,2006-01-09,Ott,Boston University,H.E.,Fr.,LW,L,5.09.75,161,Ben Hankinson  1 (612) 860-0084,"Potomac, MD",14,7.16,100.22,00:51,12:59,14,-,2,2,4,0.29,24,13,NA,NA,NA,NA,NA,NA,NA
+Connor Arseneault,2006-03-01,Rou,Cornell,ECAC,Fr.,C,L,6.02,211,NA,NA,7,7.2,50.38,00:13,00:02,23,-,1,1,2,0.29,10,5,NA,NA,NA,NA,NA,NA,NA
+Jackson Smith,2007-05-13,TC,Penn State,BigTen,Fr.,LD,L,6.04,199,NA,"Calgary, AB",14,17.21,240.87,60:14,03:31,79,-,2,2,4,0.29,62,23,689872,2022,whl-prospects-draft,1,2,Tri-City Americans,WHL
+Colton Roberts,2006-06-08,Van,Colorado College,NCHC,Fr.,RD,R,6.03.75,204,Scott Bonner  1 (604) 999-1089,"Maple Ridge, BC",14,17.43,244.08,40:09,20:35,82,1,1,2,4,0.29,39,18,671535,2021,whl-prospects-draft,1,11,Vancouver Giants,WHL
+Jonathan Morello,2006-07-31,Erie,Boston University,H.E.,Fr.,C,L,6.01.5,192,Paul Capizzano  (647) 710-5005,"Toronto, ON",15,10.68,160.15,07:16,38:13,21,1,1,2,4,0.27,24,16,738750,2022,ohl-priority-selection,13,260,Erie Otters,OHL
+Jack Murtagh,2007-08-22,Gue,Boston University,H.E.,Fr.,LW,L,6.00.5,198,Ryan Barnes  (248) 234-2248,"East Greenbush, NY",15,11.19,167.87,32:48,-,-20,3,1,-,4,0.27,38,26,783165,2023,ohl-priority-selection,9,174,Guelph Storm,OHL
+Bauer Berry,2005-10-31,NE,St Thomas,CCHA,Fr.,LD,L,6.03.5,204,Paul Ostby  1 (612) 867-0672,"Grand Forks, ND",11,13.95,153.45,00:31,14:17,-12,1,-,2,3,0.27,15,6,NA,NA,NA,NA,NA,NA,NA
+Carmelo Crandell,2005-03-02,NE,Arizona State,NCHC,Fr.,RW,R,5.11.25,176,Jason Nicholetts  1 (825) 975-1288,"St. Albert, Alta.",11,9.15,100.67,03:00,00:16,-1,2,-,1,3,0.27,19,12,643476,2020,whl-prospects-draft,7,134,Saskatoon Blades,WHL
+Grady Deering,2005-06-19,NE,Wisconsin,BigTen,Fr.,C,R,6.01.5,209,Alex Krushelnyski  1 (248) 464-0014,"Des Moines, IA",15,12.32,184.87,02:50,06:09,61,2,-,2,4,0.27,41,28,NA,NA,NA,NA,NA,NA,NA
+Francesco Dell'Elce,2005-06-23,NE,UMass Amherst,H.E.,So.,LD,L,6.00.5,170,Peter MacTavish  (613) 286-4367,"King City, ON",15,18.58,278.68,49:15,19:27,-43,2,-,2,4,0.27,61,33,723401,2021,ohl-priority-selection,6,101,Windsor Spitfires,OHL
+Matthew Cataldo,2005-05-19,NE,Brown,ECAC,Fr.,LW,L,5.11,207,NA,"Norfolk, MA",8,12.37,98.93,08:29,15:34,-19,1,1,-,2,0.25,11,7,NA,NA,NA,NA,NA,NA,NA
+Dylan Compton,2005-01-09,NE,Northeastern,H.E.,Fr.,RD,R,6.00.5,187,Haydn Hopkins  (250) 588-0554,"Victoria, BC",12,14.87,178.4,17:45,04:11,-19,1,-,2,3,0.25,19,7,603583,2020,whl-prospects-draft,5,102,Prince George Cougars,WHL
+Landon Fandel,2005-05-24,NE,Augustana,CCHA,Fr.,LD,L,5.09.75,186,NA,"Sioux Falls, SD",4,6.19,24.77,-,00:06,-9,-,1,-,1,0.25,6,4,NA,NA,NA,NA,NA,NA,NA
+Hayes Hundley,2005-03-22,NE,St Thomas,CCHA,Fr.,RD,R,6.02.5,207,Patrick Cannone  631-428-3761,"Upper Arlington, OH",12,15.65,187.75,03:28,22:47,-13,2,1,-,3,0.25,38,15,NA,NA,NA,NA,NA,NA,NA
+Christopher Lie,2005-07-27,NE,Ferris State,CCHA,So.,LD,L,5.10,163,NA,"Hamar, Norway",16,14.04,224.7,45:32,41:01,-11,1,1,2,4,0.25,29,8,NA,NA,NA,NA,NA,NA,NA
+Daniel Shlaine,2005-10-30,NE,Minnesota Duluth,NCHC,Fr.,C,L,6.00.75,172,Tobin Wright  1 (314)409-3397,"Boca Raton, FL",16,9.44,151.05,03:51,20:11,-9,2,1,1,4,0.25,30,21,NA,NA,NA,NA,NA,NA,NA
+Grayden Slipec,2005-03-06,NE,Northern Michigan,CCHA,So.,C,L,5.10.25,190,Ross Gurney  1 (604) 733-8491,"Surrey, B.C.",12,13.95,167.45,40:02,28:21,-112,-,2,1,3,0.25,21,12,603588,2020,whl-prospects-draft,2,27,Kamloops Blazers,WHL
+Lucas St-Louis,2005-03-30,NE,Harvard,ECAC,So.,LD,L,5.11,170,NA,"Greenwich, CT",8,16.32,130.52,15:20,02:36,-22,-,2,-,2,0.25,13,5,599383,2022,qmjhl-american-draft,1,2,Victoriaville Tigres,QMJHL
+Richard Gallant,2007-06-12,OPFA,Harvard,ECAC,Fr.,LW,L,5.08,166,Matt Williams  1 (248) 978-7538,NA,8,13.1,104.82,13:13,11:16,-23,1,1,-,2,0.25,20,11,748893,2023,qmjhl-american-draft,1,6,Drummondville Voltigeurs,QMJHL
+Drake Murray,2006-03-29,OPFA,Harvard,ECAC,Fr.,RD,R,6.01.25,199,Max Giese  1 (608) 295-3725,"Manhattan Beach, CA",8,14.17,113.33,00:40,16:29,-26,-,-,2,2,0.25,14,3,679634,2021,whl-us-prospect-draft,2,27,Vancouver Giants,WHL
+Anthony Romani,2005-07-12,Bar,Michigan State,BigTen,Fr.,C,R,6.00.25,184,Dylan Liptrap  (905) 466-3492,"Pickering, ON",13,12.14,157.85,25:37,00:08,78,1,2,-,3,0.23,28,14,603107,2021,ohl-priority-selection,3,41,North Bay Battalion,OHL
+Cole Brown,2005-04-27,Bfd,Notre Dame,BigTen,Fr.,RW,L,6.03,190,Michael Curran  1 (610) 247-1876,"Aurora, ON",13,13.72,178.38,19:16,-,52,1,2,-,3,0.23,29,17,738925,2021,ohl-priority-selection,3,43,Hamilton Bulldogs,OHL
+Quinn Mantei,2005-04-23,Brnd,Providence,H.E.,Fr.,LD,L,6.00,185,Joseph Caligiuri  (204) 996-3301,"Weyburn, SK",13,14.23,184.93,26:18,38:11,29,1,2,-,3,0.23,39,12,603571,2020,whl-prospects-draft,1,13,Brandon Wheat Kings,WHL
+Aram Minnetian,2005-03-19,FA,Boston College,H.E.,Jr.,RD,R,5.11,195,Jordan Neumann  1 (516) 446-3234,"Woodcliff Lake, NJ",13,17.72,230.38,13:31,46:18,57,-,2,1,3,0.23,27,13,618574,2021,ohl-priority-selection,7,136,London Knights,OHL
+Sean Barnhill,2007-01-08,Kmlp,Michigan State,BigTen,Fr.,RD,R,6.05.25,214,Eddie Ward  1 (678) 428-1237,"Scottsdale, AZ",13,13.18,171.3,01:35,22:01,80,-,1,2,3,0.23,24,12,NA,NA,NA,NA,NA,NA,NA
+Shane Vansaghi,2006-10-11,Ldn,Michigan State,BigTen,So.,RW,R,6.02.5,212,Jeff Boston  1 (217)898-4526,"St. Louis, MO",13,12.11,157.38,24:37,21:31,43,1,-,2,3,0.23,32,17,679523,2022,ohl-priority-selection,8,157,London Knights,OHL
+Paul Fischer,2005-01-30,NE,Notre Dame,BigTen,Jr.,LD,L,6.01,200,Scott Bartlett  1 585-383-1967,"River Forest, IL",13,15.88,206.45,41:26,27:17,42,1,-,2,3,0.23,34,16,NA,NA,NA,NA,NA,NA,NA
+Brady Milburn,2005-03-03,NE,Denver,NCHC,Fr.,LW,L,6.01.25,204,Shane Corston  1 (250)-803-6366,NA,13,7.32,95.1,26:11,-,-16,-,2,1,3,0.23,24,18,603589,2020,whl-prospects-draft,9,181,Regina Pats,WHL
+Landan Resendes,2005-12-10,NE,Boston College,H.E.,Fr.,RW,R,5.10,183,Matt Keator  781-771-7565,"Hudson, MA",13,12.91,167.77,02:48,07:40,-1,2,1,-,3,0.23,41,21,698196,2022,qmjhl-american-draft,1,10,Rimouski Oc√©anic,QMJHL
+Nolan Roed,2005-10-25,NE,St. Cloud State,NCHC,Fr.,C,L,5.11,186,Paul Ostby  1 (612) 867-0672,"White Bear Lake, MN",13,12.65,164.5,39:57,15:08,6,1,1,1,3,0.23,28,14,NA,NA,NA,NA,NA,NA,NA
+Maxim Strbak,2005-04-13,NE,Michigan State,BigTen,Jr.,RD,R,6.03,212,Craig Oster  1 (416) 818-5411,"Kosice, Slovakia",13,15.45,200.85,22:04,32:39,90,1,1,1,3,0.23,50,21,NA,NA,NA,NA,NA,NA,NA
+Eric Nilson,2007-05-11,Port,Michigan State,BigTen,Fr.,C,R,6.00,166,Claes Elefalk  1 46 70 721 6112,"Örebro, Sweden",13,12.81,166.52,08:26,21:31,35,-,2,1,3,0.23,18,8,NA,NA,NA,NA,NA,NA,NA
+Will Felicio,2006-05-19,SJ,Union,ECAC,So.,LD,L,5.09.5,160,Vincent Fensore  1 (914) 610-6439,"Holden, MA",13,14.82,192.67,36:48,00:38,84,-,2,1,3,0.23,58,15,597647,2022,qmjhl-entry-draft,11,196,Saint John Sea Dogs,QMJHL
+Brendan Dunphy,2006-02-02,Wen,Connecticut,H.E.,Fr.,LD,L,6.05,207,Patrick Bedell  1 516-761-5293,"Gatineau, QC",13,12.85,167.08,00:41,24:15,23,1,1,1,3,0.23,36,11,NA,NA,NA,NA,NA,NA,NA
+Cayden Lindstrom,2006-02-03,MH,Michigan State,BigTen,Fr.,C,L,6.03,213,Daren Hermiston  1 (310) 407-0200,"Fort St John, BC",9,11.23,101.1,21:01,10:50,45,1,1,-,2,0.22,27,15,739213,2021,whl-prospects-draft,3,54,Medicine Hat Tigers,WHL
+Martin Masa,2005-07-14,NE,Providence,H.E.,Fr.,LD,L,6.01.25,194,Jonathan Lachance  1 418-998-9821,"Brno, Czechia",9,8.92,80.32,-,08:02,5,-,1,1,2,0.22,6,1,NA,NA,NA,NA,NA,NA,NA
+Jamison Sluys,2005-09-03,NE,Western Michigan,NCHC,Fr.,C,L,5.09.5,193,Bobby Gauthier,NA,9,8.79,79.07,06:27,00:03,20,1,-,1,2,0.22,13,9,705306,2020,whl-us-prospect-draft,1,5,Prince Albert Raiders,WHL
+Hoyt Stanley,2005-02-04,NE,Cornell,ECAC,Jr.,RD,R,6.02.25,187,Brandon Morley  1 360-550-1430,"West Vancouver, BC",9,18.77,168.97,17:30,14:20,55,-,1,1,2,0.22,31,12,535577,2020,whl-prospects-draft,4,81,Everett Silvertips,WHL
+Quinn McCall,2005-01-12,Erie,Holy Cross,AHA,Fr.,RD,R,5.11,172,Pete Rutili  1 (312) 952-1115,"St. John, IN",14,12.74,178.35,09:30,01:17,52,1,1,1,3,0.21,31,15,NA,NA,NA,NA,NA,NA,NA
+Drew Schock,2007-02-07,FA,Michigan,BigTen,Fr.,LD,L,5.11.5,178,Kevin Magnuson  1 (847) 372-0755,"Green Bay, WI",14,11.37,159.12,00:06,08:55,15,1,2,-,3,0.21,32,19,NA,NA,NA,NA,NA,NA,NA
+Kamil Bednarik,2006-05-26,Kit,Boston University,H.E.,So.,C,L,6.00.25,187,Sean Coffey,"Elmhurst, IL",14,12.52,175.25,47:54,35:02,-53,-,1,2,3,0.21,22,11,618959,2022,ohl-priority-selection,7,132,Kitchener Rangers,OHL
+Daniel Alexander Jencko,2005-01-09,NE,UMass Amherst,H.E.,So.,C,L,5.11.25,180,Ross Gurney  1 (604) 733-8491,"Humenné, Slovakia",14,13.48,188.77,45:15,-,-13,1,-,2,3,0.21,28,18,NA,NA,NA,NA,NA,NA,NA
+Alexander Zetterberg,2006-04-27,NE,Minnesota State,CCHA,So.,C,R,5.07,158,NA,"Sundsvall, Sweden",14,12.86,180.07,47:05,00:28,14,2,-,1,3,0.21,44,26,NA,NA,NA,NA,NA,NA,NA
+Tomas Mrsic,2006-02-26,PA,Colorado College,NCHC,Fr.,C,L,5.11.25,170,Daren Hermiston  1 (310) 407-0200,"Surrey, BC",14,12.07,168.95,34:55,00:00,54,1,2,-,3,0.21,42,24,597551,2021,whl-prospects-draft,1,8,Medicine Hat Tigers,WHL
+Reid Andresen,2005-04-29,Wen,Michigan Tech,CCHA,Fr.,LD,L,5.07.75,161,NA,NA,14,12.15,170.13,33:20,00:00,20,1,1,1,3,0.21,18,8,603574,2020,whl-prospects-draft,1,11,Medicine Hat Tigers,WHL
+Daniel Astapovich,2005-03-13,NE,Merrimack,H.E.,Fr.,C,R,6.03,199,Ryan Ballard  1 (248) 990-4602,"Birmingham, MI",10,12.14,121.43,04:27,12:50,5,-,1,1,2,0.2,16,7,NA,NA,NA,NA,NA,NA,NA
+Blake Bechen,2005-01-25,NE,Minnesota Duluth,NCHC,So.,C,R,5.11.75,188,Alex Krushelnyski  1 (248) 464-0014,"Dubuque, IA",15,10.84,162.65,19:28,01:37,-2,-,1,2,3,0.2,19,7,NA,NA,NA,NA,NA,NA,NA
+Lukas Klecka,2005-04-12,NE,UMass Amherst,H.E.,Fr.,RW,R,5.11,179,Lukas Vepy,"Bratislava, Slovakia",15,10.95,164.3,19:36,10:17,-45,2,-,1,3,0.2,20,10,NA,NA,NA,NA,NA,NA,NA
+Elias Zimmerman,2005-08-08,NE,UMass Amherst,H.E.,Fr.,C,L,6.06,217,Patrick Bedell  1 516-761-5293,"Gävle, Sweden",5,11.27,56.37,00:41,-,-25,-,-,1,1,0.2,5,3,NA,NA,NA,NA,NA,NA,NA
+Kristian Epperson,2006-05-16,Sag,Denver,NCHC,Fr.,LW,L,5.11.25,180,Pete Rutili  1 (312) 952-1115,"Mequon, WI",15,11.67,175.1,31:43,00:38,58,3,-,-,3,0.2,39,21,694561,2022,ohl-priority-selection,5,84,Saginaw Spirit,OHL
+Luke Misa,2005-11-25,Brm,Penn State,BigTen,Fr.,C,L,5.10.25,176,Dave Gagner  1 (905) 334-1933,"Oakville, ON",16,11.24,179.87,31:05,00:04,91,2,-,1,3,0.19,48,31,698042,2021,ohl-priority-selection,1,9,Mississauga Steelheads,OHL
+Maxon Vig,2005-11-17,NE,Bemidji State,CCHA,Fr.,LD,L,6.01.5,212,NA,"Bismarck, ND",16,13.87,221.9,00:42,54:24,42,2,-,1,3,0.19,32,18,NA,NA,NA,NA,NA,NA,NA
+Adam Kleber,2006-03-24,OPFA,Minnesota Duluth,NCHC,So.,RD,R,6.05.5,215,Chris Lepkowski  1 440-865-6268,"Chaska, MN",16,17.51,280.22,03:58,47:10,38,2,1,-,3,0.19,51,25,597574,2021,whl-us-prospect-draft,2,34,Portland Winterhawks,WHL
+Michael Phelan,2006-05-04,FA,Miami,NCHC,Fr.,RD,R,5.10.5,177,Pete Rutili  1 (312) 952-1115,"Hinsdale, IL",11,15.15,166.7,00:53,25:50,-26,-,1,1,2,0.18,15,7,NA,NA,NA,NA,NA,NA,NA
+Lukas McCloskey,2005-03-25,Wen,Army,AHA,Fr.,RD,R,6.03,216,NA,"Irvine, CA",11,14.26,156.83,20:14,34:44,-24,1,-,1,2,0.18,26,5,NA,NA,NA,NA,NA,NA,NA
+Matteo Michels,2005-06-29,Brnd,Vermont,H.E.,NA,C,R,5.10.75,168,Colby Drost  1 (201) 574-6231,"Colleyville, TX",12,11.6,139.18,10:26,09:32,-14,-,1,1,2,0.17,20,16,682734,2020,whl-us-prospect-draft,1,18,Regina Pats,WHL
+Conrad Fondrk,2007-06-01,Edm,Boston University,H.E.,Fr.,C,L,6.00,202,Ben Hankinson  1 (612) 860-0084,"White Bear Lake, MN",12,10.19,122.3,23:14,00:59,-51,1,-,1,2,0.17,21,12,791630,2022,whl-us-prospect-draft,1,18,Kamloops Blazers,WHL
+Philippe Blais-Savoie,2005-06-10,NE,Colorado College,NCHC,So.,LD,L,6.00.5,190,Eddie Ward  1 (678) 428-1237,"San Jose, CA",6,14.99,89.93,08:36,12:51,31,1,-,-,1,0.17,26,17,618648,2020,whl-us-prospect-draft,1,7,Vancouver Giants,WHL
+Tyler Borgula,2005-10-06,NE,Quinnipiac,ECAC,So.,RW,R,5.08.5,164,Chad McDonald  1 (269) 788-5055,"Livonia, MI",12,11.31,135.7,07:45,00:05,77,-,1,1,2,0.17,54,28,NA,NA,NA,NA,NA,NA,NA
+Hudson Miller,2005-07-14,NE,Yale,ECAC,Fr.,LD,R,6.02.25,197,Vincent Fensore  1 (914) 610-6439,"Syosset, NY",6,14.67,88.05,00:19,20:22,7,-,1,-,1,0.17,8,2,NA,NA,NA,NA,NA,NA,NA
+Jack Pechar,2005-03-20,NE,Northeastern,H.E.,Fr.,RW,R,6.01,198,Nick Fabrizio  1 (773) 718-3416,"Niskayuna, NY",12,9.56,114.78,08:41,01:40,-2,1,-,1,2,0.17,17,12,NA,NA,NA,NA,NA,NA,NA
+Teddy Townsend,2005-09-02,NE,Minnesota,BigTen,Fr.,LW,L,5.10.25,170,Scott Bartlett  1 585-383-1967,"Eden Prairie, MN",6,9.86,59.18,00:45,-,-2,1,-,-,1,0.17,15,6,NA,NA,NA,NA,NA,NA,NA
+Aidan Willis,2005-01-11,NE,Air Force,AHA,Fr.,C/LW,L,5.11,183,Thomas Lynn  1 (651) 260-9257,"Farmington, MN",12,12.23,146.75,25:05,07:49,18,-,1,1,2,0.17,26,15,664657,2020,whl-us-prospect-draft,2,44,Red Deer Rebels,WHL
+Dylan Hunt,2006-02-09,OPFA,Yale,ECAC,Fr.,LD,L,6.00.25,174,Ian Moran,"Marlborough, MA",6,15.72,94.3,00:14,22:37,-29,-,1,-,1,0.17,6,-,NA,NA,NA,NA,NA,NA,NA
+Noah Powell,2005-02-02,Osh,Arizona State,NCHC,So.,RW,R,6.01.25,201,Ryan Barnes  (248) 234-2248,"Northbrook, IL",12,10.12,121.38,08:56,-,-77,1,-,1,2,0.17,20,10,NA,NA,NA,NA,NA,NA,NA
+Andrew Strathmann,2005-02-27,Fli,North Dakota,NCHC,So.,LD,L,5.10.75,187,Pete Rutili  1 (312) 952-1115,"Beach Park, IL",13,10.09,131.18,04:01,13:04,43,-,1,1,2,0.15,18,10,637628,2021,ohl-priority-selection,11,206,Flint Firebirds,OHL
+Michael Burchill,2005-04-29,NE,Northern Michigan,CCHA,Fr.,C,R,5.09.75,163,Shawn Hunwick  1 586.822.0670,"Mundelein, IL",13,13.35,173.52,14:33,29:52,-71,1,1,-,2,0.15,30,15,NA,NA,NA,NA,NA,NA,NA
+Dashel Oliver,2005-02-24,NE,Notre Dame,BigTen,Fr.,RW,R,5.09.75,188,Kevin Magnuson  1 (847) 372-0755,"Bloomington, IN",13,8.53,110.92,00:53,-,-16,-,1,1,2,0.15,18,12,NA,NA,NA,NA,NA,NA,NA
+Colin Ralph,2005-10-04,NE,Michigan State,BigTen,So.,LD,L,6.04.25,226,Tobin Wright  1 (314)409-3397,NA,13,16.21,210.72,02:37,36:04,93,1,-,1,2,0.15,55,15,NA,NA,NA,NA,NA,NA,NA
+Carter Slaggert,2005-03-04,NE,Notre Dame,BigTen,Jr.,C,L,5.09.75,170,NA,"South Bend, IN",13,12.06,156.8,01:03,41:08,-21,2,-,-,2,0.15,26,14,NA,NA,NA,NA,NA,NA,NA
+Joel Plante,2005-06-26,Port,Nebraska Omaha,NCHC,Fr.,F,R,5.11.5,169,NA,NA,13,9.56,124.23,01:02,09:37,-40,2,-,-,2,0.15,19,13,NA,NA,NA,NA,NA,NA,NA
+Remi Gelinas,2005-05-25,Rou,Clarkson,ECAC,Fr.,C,L,6.00,187,Rick Dorval  613-282-7516,"Deux-Montagnes, QC",13,10.82,140.67,31:40,01:07,4,1,1,-,2,0.15,17,7,NA,NA,NA,NA,NA,NA,NA
+William Belle,2007-01-14,Sktn,Notre Dame,BigTen,Fr.,RW,R,6.03.5,225,Scott Bartlett  1 585-383-1967,"Minnetonka, MN",13,8.36,108.7,00:44,07:05,-32,1,1,-,2,0.15,22,9,577004,2022,whl-us-prospect-draft,2,26,Saskatoon Blades,WHL
+Luke Malboeuf,2005-01-07,NE,Colgate,ECAC,Fr.,RD,R,6.00,190,Stephen Reich  1 (818) 582-2444,"Monroeville, PA",14,11.29,158.12,00:27,25:59,-14,-,-,2,2,0.14,15,6,NA,NA,NA,NA,NA,NA,NA
+Austin Baker,2006-02-12,OS,Michigan State,BigTen,Fr.,LW,L,6.00,190,Ryan Barnes  (248) 234-2248,"White Lake, MI",7,6.64,46.47,00:20,-,22,-,-,1,1,0.14,5,3,NA,NA,NA,NA,NA,NA,NA
+Anthony Allain-Samake,2007-09-10,Rou,Connecticut,H.E.,Fr.,LD,L,6.00.75,178,NA,"Gatineau, QC",14,13.55,189.7,11:17,01:04,10,-,1,1,2,0.14,35,14,NA,NA,NA,NA,NA,NA,NA
+Charlie Trethewey,2007-08-02,Sag,Boston University,H.E.,Fr.,RD,R,6.01,200,Scott Bartlett  1 585-383-1967,"Woodbine, MD",14,8.47,118.65,00:24,22:13,-28,-,-,2,2,0.14,20,5,577173,2023,ohl-priority-selection,5,96,Saginaw Spirit,OHL
+Tanner Henricks,2006-07-25,TC,St. Cloud State,NCHC,Fr.,RD,R,6.03.75,220,Allan Walsh  1 (310) 493-3316,"Las Vegas, NV",7,12,84,24:32,02:37,32,1,-,-,1,0.14,12,9,NA,NA,NA,NA,NA,NA,NA
+Larry Keenan,2005-03-15,Bfd,UMass Amherst,H.E.,So.,LD,L,6.03.5,180,Brian Bartlett  1 (585) 737-5341,"Midhurst, ON",15,20.04,300.62,27:07,22:37,-33,1,1,-,2,0.13,77,33,603427,2021,ohl-priority-selection,7,133,Hamilton Bulldogs,OHL
+Andrew Brown,2005-07-01,CB,St. Lawrence,ECAC,Fr.,LD,L,5.10.75,183,Tommy Bertrand  514-243-4250,"Oakville, ON",15,16.86,252.93,44:46,28:28,-66,-,1,1,2,0.13,62,33,726219,2021,ohl-priority-selection,15,280,Sudbury Wolves,OHL
+Landon Nycz,2007-10-04,FA,UMass Amherst,H.E.,Fr.,LD,L,6.02,201,Jordan Neumann  1 (516) 446-3234,"Brownstown Township, MI",15,12.89,193.4,01:36,00:03,-46,1,1,-,2,0.13,40,24,NA,NA,NA,NA,NA,NA,NA
+Nicholas Fascia,2005-04-28,NE,Penn State,BigTen,So.,LD,L,6.01.25,183,Sean Coffey,"Blackwood, NJ",15,10.1,151.55,01:12,43:11,-4,1,1,-,2,0.13,32,14,NA,NA,NA,NA,NA,NA,NA
+Reid Varkonyi,2006-01-15,OPFA,Denver,NCHC,Fr.,F,L,5.10.25,183,Kurt Overhardt  1 (303) 886-6483,"Salmon Arm, BC",15,7.6,113.95,05:52,18:15,11,-,2,-,2,0.13,22,16,597838,2021,whl-prospects-draft,3,59,Portland Winterhawks,WHL
+Matthew Mania,2005-01-11,Fli,Michigan,BigTen,Fr.,RD,R,6.00.75,193,Vladimir Spektor  1 206-331-8833,"Lakeland, MI",8,9.06,72.52,02:32,-,29,1,-,-,1,0.12,12,5,603136,2021,ohl-priority-selection,4,60,Sudbury Wolves,OHL
+Finn Brink,2005-04-06,NE,Wisconsin,BigTen,Fr.,LW,L,5.09.75,179,Scott Bartlett  1 585-383-1967,"Maple Grove, MN",8,8.4,67.23,01:06,02:40,31,-,1,-,1,0.12,10,5,664595,2020,whl-us-prospect-draft,2,30,Kelowna Rockets,WHL
+Luca Primerano,2005-03-17,NE,Robert Morris,AHA,Fr.,LW,L,6.02,191,Lewis Gross  1 (917) 446-2172,NA,8,8.55,68.43,-,01:09,-11,1,-,-,1,0.12,14,6,NA,NA,NA,NA,NA,NA,NA
+Ian Scherzer,2005-07-03,NE,Rensselaer,ECAC,Fr.,C,L,5.11,192,NA,"Villach, Austria",8,12.11,96.85,08:16,-,-14,-,1,-,1,0.12,19,9,NA,NA,NA,NA,NA,NA,NA
+Rylan Brown,2005-01-23,NE,Michigan Tech,CCHA,So.,LD,L,5.10.75,155,Shane Corston  1 (250)-803-6366,NA,9,12.97,116.72,15:42,00:10,17,-,-,1,1,0.11,18,11,642746,2020,whl-prospects-draft,3,46,Prince George Cougars,WHL
+Reid Daavettila,2005-05-04,NE,Michigan Tech,CCHA,Fr.,C,R,6.01.75,199,NA,"Howell, MI",9,10.08,90.73,01:07,09:43,-4,-,-,1,1,0.11,12,8,760523,2021,ohl-priority-selection,9,175,Saginaw Spirit,OHL
+Bryce Ingles,2005-07-08,NE,Ohio State,BigTen,Fr.,RD,R,5.08.25,190,Colby Drost  1 (201) 574-6231,"Clyde, MI",9,14.9,134.12,04:05,11:18,23,-,1,-,1,0.11,28,10,NA,NA,NA,NA,NA,NA,NA
+Alex Laurenza,2005-02-24,NE,Union,ECAC,Fr.,C,L,5.09,150,John Bostock  1 (401) 471-6444,"Woodbridge, ON",9,11.26,101.35,23:13,00:04,31,-,-,1,1,0.11,19,9,726404,2021,ohl-priority-selection,11,212,Niagara IceDogs,OHL
+Blake Steenerson,2005-04-29,NE,Vermont,H.E.,So.,RW,R,6.03.75,210,Tony Michel  1 612-805-9625,NA,9,11.11,100.03,08:40,-,1,1,-,-,1,0.11,19,11,NA,NA,NA,NA,NA,NA,NA
+Alexander Bales,2006-07-06,FA,Providence,H.E.,So.,LD,L,5.09.5,183,Vincent Fensore  1 (914) 610-6439,"East Amherst, NY",10,13.18,131.75,00:59,22:56,18,-,-,1,1,0.1,21,14,NA,NA,NA,NA,NA,NA,NA
+Joe Gramer,2005-07-14,NE,Nebraska Omaha,NCHC,So.,LD,L,6.00.5,197,Tobin Wright  1 (314)409-3397,"Moorhead, MN",10,7.23,72.33,00:18,17:03,-26,-,1,-,1,0.1,9,2,NA,NA,NA,NA,NA,NA,NA
+Michael Hagens,2005-02-18,NE,Boston College,H.E.,So.,LD,L,5.11,170,John Osei-Tutu,"Hauppauge, NY",10,14.02,140.22,00:49,01:39,9,-,-,1,1,0.1,21,10,NA,NA,NA,NA,NA,NA,NA
+Xavier Veilleux,2006-03-23,Que,Cornell,ECAC,Fr.,LD,L,6.00.25,194,Jonathan Lachance  1 418-998-9821,NA,10,19.25,192.52,23:45,15:04,57,-,1,-,1,0.1,44,18,NA,NA,NA,NA,NA,NA,NA
+Kristian Kostadinski,2005-05-20,NE,Boston College,H.E.,Fr.,LD,L,6.05,219,Simon Olsson  011 46 46 705 318 884,"Göteborg, Sweden",11,9.39,103.3,-,08:59,29,-,-,1,1,0.09,13,6,NA,NA,NA,NA,NA,NA,NA
+Jordan Ronn,2005-06-09,NE,Minnesota State,CCHA,Fr.,C,L,5.10.25,177,Colby Drost  1 (201) 574-6231,NA,11,7.83,86.08,05:43,00:36,-27,-,1,-,1,0.09,7,3,NA,NA,NA,NA,NA,NA,NA
+Cameron Eke,2005-04-23,Wsr,Niagara,AHA,Fr.,LD,L,6.02,190,Patrick Bedell  1 516-761-5293,"St. Catharines, ON",11,7.48,82.33,00:14,03:21,15,-,1,-,1,0.09,21,10,535647,2022,ohl-u18-priority-selection,1,19,Windsor Spitfires,OHL
+Gavin Cornforth,2006-12-15,Mon,Boston College,H.E.,Fr.,RW,R,5.08.25,159,Jerome Buckley  1 (617) 645-3511,"Boston, MA",13,9.36,121.65,00:06,00:07,34,-,1,-,1,0.08,21,13,597531,2022,qmjhl-entry-draft,6,107,Moncton Wildcats,QMJHL
+Maxwell Chakrabarti,2005-06-21,NE,Augustana,CCHA,Fr.,RD,R,6.03,180,NA,NA,12,12.59,151.03,03:07,04:59,25,-,1,-,1,0.08,37,19,NA,NA,NA,NA,NA,NA,NA
+Liam Hupka,2005-06-27,NE,Minnesota State,CCHA,Fr.,RD,R,6.03,189,NA,"Eden Prairie, MN",13,9.87,128.32,00:39,22:41,-3,-,-,1,1,0.08,18,8,664617,2020,whl-us-prospect-draft,2,32,Spokane Chiefs,WHL
+Reid Morich,2005-04-11,NE,Minnesota State,CCHA,Fr.,RW,R,6.01.5,199,NA,NA,13,12.03,156.45,28:06,-,-20,1,-,-,1,0.08,11,5,NA,NA,NA,NA,NA,NA,NA
+Patrick Murphy,2005-12-01,NE,Stonehill,D1Ind,NA,RW,R,5.10,186,Peter Fish  1 (978) 655-7117,"North Kingstown, RI",13,12.04,156.48,37:59,00:11,65,-,-,1,1,0.08,56,31,706035,2022,qmjhl-american-draft,1,16,Saint John Sea Dogs,QMJHL
+Jax Wismer,2005-03-03,NE,Vermont,H.E.,So.,LD,L,5.10.5,181,NA,"Port Alberni, BC",12,15.92,191.03,32:34,22:23,-10,1,-,-,1,0.08,36,11,738927,2021,ohl-priority-selection,5,85,Niagara IceDogs,OHL
+Caeden Herrington,2006-01-26,OPFA,Vermont,H.E.,Fr.,RD,R,6.02,203,Colby Drost  1 (201) 574-6231,"Manchester, VT",12,14.68,176.12,38:40,01:14,33,1,-,-,1,0.08,39,18,691831,2022,qmjhl-american-draft,2,25,Moncton Wildcats,QMJHL
+Justin Kipkie,2005-07-28,Vic,Arizona State,NCHC,Fr.,RD,L,6.03.25,208,Blake Robson  1 (403) 466-6839,"Calgary, AB",13,15.86,206.17,40:19,02:20,-43,-,1,-,1,0.08,45,22,535603,2020,whl-prospects-draft,6,126,Victoria Royals,WHL
+Cole Miller,2005-02-04,Edm,Canisius,AHA,Fr.,C,R,6.03.75,187,Ross Gurney  1 (604) 733-8491,"Edmonton, AB",14,11.26,157.7,24:44,08:47,-46,-,-,1,1,0.07,23,11,643460,2020,whl-prospects-draft,1,16,Lethbridge Hurricanes,WHL
+Richard Baran,2005-10-24,NE,Arizona State,NCHC,Fr.,LD,L,6.00.75,185,John Osei-Tutu,"Bratislava, Slovakia",14,15.43,216.08,03:29,50:03,-61,-,-,1,1,0.07,19,6,NA,NA,NA,NA,NA,NA,NA
+Kai Janviriya,2005-04-02,NE,Connecticut,H.E.,So.,RD,R,5.08,170,NA,"West Bloomfield, MI",14,19.63,274.83,33:58,34:01,7,-,-,1,1,0.07,34,11,NA,NA,NA,NA,NA,NA,NA
+Finn McLaughlin,2006-02-28,OPFA,Minnesota,BigTen,Fr.,LD,L,6.02,203,Dave Cowan  1 (818) 582-2444,"Canmore, AB",14,9.86,138.08,01:10,00:02,7,-,-,1,1,0.07,26,9,597843,2021,whl-prospects-draft,8,175,Saskatoon Blades,WHL
+Easton Wainwright,2005-01-19,Sar,Colgate,ECAC,Fr.,C,L,5.10.25,190,NA,"Mount Hope, ON",14,14.02,196.27,08:29,12:01,-19,1,-,-,1,0.07,35,22,698043,2021,ohl-priority-selection,9,172,Sarnia Sting,OHL
+Brady Cleveland,2005-04-01,Sby,Minnesota Duluth,NCHC,Jr.,LD,L,6.04.75,210,Eddie Ward  1 (678) 428-1237,"Wausau, WI",15,8.33,124.93,00:12,21:57,2,-,-,1,1,0.07,11,8,717255,2023,ohl-priority-selection,7,130,Sudbury Wolves,OHL
+Lev Katzin,2007-05-13,Gue,Penn State,BigTen,Fr.,LW,L,5.08.25,171,Dave Nicoletti  1 (647) 554-9802,"Thornhill, ON",16,8.84,141.4,00:59,15:11,2,-,-,1,1,0.06,23,17,577181,2023,ohl-priority-selection,5,94,Guelph Storm,OHL
+Jacob Rombach,2007-04-01,MH,Minnesota,BigTen,Fr.,LD,L,6.06.25,209,Walt Kyle  1 203-912-9429,"Blaine, MN",16,16.05,256.83,00:37,16:35,-157,-,-,1,1,0.06,15,7,NA,NA,NA,NA,NA,NA,NA
+John Whipple,2006-01-20,OPFA,Minnesota,BigTen,So.,LD,L,6.00.5,192,Michael Curran  1 (610) 247-1876,"Deephaven, MN",16,14.97,239.47,01:21,27:54,-45,1,-,-,1,0.06,36,13,597751,2021,whl-us-prospect-draft,1,6,Swift Current Broncos,WHL
+David Adaszynski,2005-05-25,Cgy,UMass Lowell,H.E.,Fr.,C,L,5.10.5,195,Joseph Oliver  1 (250) 308-1819,NA,7,8.03,56.22,00:50,02:51,-23,-,-,-,NA,NA,7,-,643356,2020,whl-prospects-draft,6,112,Calgary Hitmen,WHL
+Carson Birnie,2005-02-22,Cgy,Michigan Tech,CCHA,Fr.,C,L,6.01,184,Matt Sharuga  1 (780) 686-6454,NA,13,8.39,109.13,02:08,17:14,18,-,-,-,NA,NA,14,7,603572,2020,whl-prospects-draft,8,160,Red Deer Rebels,WHL
+Will McDonough,2005-06-18,Chi,Harvard,ECAC,So.,RW,R,6.02,191,Matt Keator  781-771-7565,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,603023,2021,qmjhl-american-draft,2,34,Chicoutimi Saguen√©ens,QMJHL
+Anthony Biakabutuka,2006-06-20,Dru,Holy Cross,AHA,Fr.,LD,L,6.02.75,210,NA,NA,2,5.14,10.28,-,-,-12,-,-,-,NA,NA,-,-,653590,2022,qmjhl-entry-draft,10,176,Saint John Sea Dogs,QMJHL
+Ben Kevan,2007-01-03,Eve,Arizona State,NCHC,Fr.,RW,R,6.00.5,179,Brian Schoelzel  1 303-378-4922,"Fairfield, CA",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Donato Bracco,2007-07-26,FA,Harvard,ECAC,Fr.,LD,L,5.10.25,174,Matt Keator  781-771-7565,"Locust Valley, NY",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Chris Reiniger,2006-03-27,FA,Princeton,ECAC,Fr.,RD,R,5.08,165,Ian Moran,"Annandale, NJ",1,13.32,13.32,-,00:02,2,-,-,-,NA,NA,1,1,NA,NA,NA,NA,NA,NA,NA
+Matthew Souliere,2006-08-01,FA,Princeton,ECAC,Fr.,LW,L,6.03,190,John Jorginson  1 (705) 238-1387,"London, ON",1,4.25,4.25,-,-,2,-,-,-,NA,NA,-,-,879169,2022,ohl-priority-selection,12,230,Ottawa 67's,OHL
+Teddy Spitznagel,2006-04-06,FA,Michigan,BigTen,Fr.,C,L,6.02.5,191,Chris Lepkowski  1 440-865-6268,"Bloomfield Hills, MI",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Brenden Tighe,2006-08-14,FA,Brown,ECAC,Fr.,RW,R,5.10.25,187,Chad McDonald  1 (269) 788-5055,"Birmingham, MI",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Jay Feldberg,2006-02-21,Gue,Boston University,H.E.,Fr.,C,R,5.11,179,Ryan Barnes  (248) 234-2248,"Mississauga, ON",3,4.09,12.28,-,00:29,2,-,-,-,NA,NA,-,-,597704,2022,ohl-priority-selection,4,75,Guelph Storm,OHL
+Carter Amico,2007-03-15,Hal,Boston University,H.E.,Fr.,RD,R,6.05.5,232,Jordan Neumann  1 (516) 446-3234,"Portland, ME",11,8.52,93.72,00:18,11:24,-17,-,-,-,NA,NA,14,3,851367,2023,qmjhl-entry-draft,12,219,Halifax Mooseheads,QMJHL
+Gavin McCarthy,2005-06-02,Kgn,Boston University,H.E.,Jr.,RD,R,6.01.5,186,Ryan Barnes  (248) 234-2248,"Clarence Center, NY",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,685705,2021,ohl-priority-selection,8,156,Windsor Spitfires,OHL
+Ryan Fine,2005-03-14,Kit,Harvard,ECAC,Jr.,C,R,5.07,175,John Osei-Tutu,"Long Island, NY",2,7.22,14.45,02:19,-,4,-,-,-,NA,NA,3,-,599379,2021,ohl-priority-selection,5,99,Kitchener Rangers,OHL
+John Mooney,2007-03-08,Kit,Minnesota,BigTen,Fr.,C,R,5.07.25,160,Scott Bartlett  1 585-383-1967,"West Mifflin, PA",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Riley Bassen,2005-04-26,NE,Merrimack,H.E.,Fr.,C,R,5.10.75,173,Jeff Boston  1 (217)898-4526,"Frisco, TX",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,682727,2020,whl-us-prospect-draft,2,35,Lethbridge Hurricanes,WHL
+Calvin Beard,2005-10-04,NE,Air Force,AHA,Fr.,RD,R,6.02,196,NA,"Southborough, MA",1,6.13,6.13,-,-,8,-,-,-,NA,NA,4,2,NA,NA,NA,NA,NA,NA,NA
+Joe Belisle,2005-06-06,NE,St. Cloud State,NCHC,Fr.,LD,L,5.11,184,NA,"Hugo, MN",4,6.53,26.12,-,05:20,-1,-,-,-,NA,NA,5,2,NA,NA,NA,NA,NA,NA,NA
+Cameron Briere,2005-11-05,NE,Nebraska Omaha,NCHC,Fr.,LW,L,5.10,163,Jeff Boston  1 (217)898-4526,"Stillwater, MN",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,739354,2021,ohl-priority-selection,7,139,Barrie Colts,OHL
+Joe Connor,2005-03-31,NE,Northeastern,H.E.,So.,C,L,5.10,173,Vincent Fensore  1 (914) 610-6439,"Amherst, NH",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,535653,2021,qmjhl-american-draft,1,5,Moncton Wildcats,QMJHL
+Brock Cummings,2005-03-23,NE,Dartmouth,ECAC,Fr.,C,L,6.01,200,NA,"Mississauga, ON",6,13.2,79.22,09:33,10:35,8,-,-,-,NA,NA,9,4,618640,2021,ohl-priority-selection,11,200,Sudbury Wolves,OHL
+Conner De Haro,2005-10-17,NE,New Hampshire,H.E.,Fr.,LD,L,5.10.5,191,Alex Krushelnyski  1 (248) 464-0014,"Raleigh, NC",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Brock Devlin,2005-05-11,NE,Dartmouth,ECAC,Fr.,LD,L,5.10,165,NA,"Mission Viejo, CA",2,7.64,15.28,03:42,-,12,-,-,-,NA,NA,4,1,NA,NA,NA,NA,NA,NA,NA
+David Elmy,2005-01-29,NE,Canisius,AHA,Fr.,C,R,6.00,194,NA,"Mississauga, ON",2,8.16,16.33,-,-,-13,-,-,-,NA,NA,1,-,710833,2021,ohl-priority-selection,11,202,Guelph Storm,OHL
+Hudson Gorski,2005-09-05,NE,Cornell,ECAC,Fr.,RD,R,6.02.75,185,Jordan Neumann  1 (516) 446-3234,"Scotch Plains, NJ",3,7.61,22.82,-,00:58,8,-,-,-,NA,NA,2,1,NA,NA,NA,NA,NA,NA,NA
+Jake Gutwirth,2005-07-15,NE,Stonehill,D1Ind,Fr.,C,L,5.09,170,NA,"Brooklyn, NY",8,8.21,65.7,00:34,02:14,7,-,-,-,NA,NA,6,3,NA,NA,NA,NA,NA,NA,NA
+Donovan Hamilton,2005-12-03,NE,Cornell,ECAC,Fr.,LD,L,6.03.5,200,Scott Bartlett  1 585-383-1967,"Kenmore, NY",3,6.36,19.07,-,-,9,-,-,-,NA,NA,1,-,NA,NA,NA,NA,NA,NA,NA
+Coleson Hanrahan,2005-04-16,NE,UMass Amherst,H.E.,Fr.,RD,R,5.10,187,NA,"Longmeadow, MA",8,5.55,44.43,-,01:06,-16,-,-,-,NA,NA,9,2,NA,NA,NA,NA,NA,NA,NA
+Easton Hewson,2005-07-08,NE,Minnesota State,CCHA,Fr.,LD,L,6.04,221,James Haddad  604-401-9891,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Landen Hilditch,2005-08-17,NE,Rensselaer,ECAC,Fr.,RD,R,6.02.25,200,NA,"Surrey, BC",5,7.32,36.6,-,00:13,-5,-,-,-,NA,NA,3,1,NA,NA,NA,NA,NA,NA,NA
+Drew Hockley,2005-03-03,NE,Quinnipiac,ECAC,So.,RD,R,6.02.75,179,Shane Corston  1 (250)-803-6366,"Kentville, N.S.",7,7.69,53.8,01:30,-,13,-,-,-,NA,NA,13,5,NA,NA,NA,NA,NA,NA,NA
+Oscar Karlsson,2005-07-18,NE,Bemidji State,CCHA,Fr.,LW,L,6.02,179,NA,NA,2,8.06,16.13,-,00:06,-7,-,-,-,NA,NA,2,-,NA,NA,NA,NA,NA,NA,NA
+Kyle Kim,2005-01-06,NE,Boston University,H.E.,Fr.,RD,R,6.01.5,175,Kevin Magnuson  1 (847) 372-0755,"Northville, MI",1,9.88,9.88,-,-,-1,-,-,-,NA,NA,1,-,710105,2021,ohl-priority-selection,15,287,Owen Sound Attack,OHL
+Charlie Kinsman,2005-03-17,NE,Vermont,H.E.,So.,RD,R,5.10.5,192,Paul Capizzano  (647) 710-5005,"West Seneca, NY",8,11.45,91.63,00:07,22:55,13,-,-,-,NA,NA,20,7,701591,2021,ohl-priority-selection,13,246,Flint Firebirds,OHL
+A.J. Lacroix,2005-04-25,NE,UMass Amherst,H.E.,Fr.,LW,L,6.00,178,Daren Hermiston  1 (310) 407-0200,"West Vancouver, BC",8,8.05,64.37,00:05,05:58,-11,-,-,-,NA,NA,4,1,647859,2020,whl-prospects-draft,2,34,Calgary Hitmen,WHL
+Seamus Latta,2005-04-08,NE,Princeton,ECAC,Fr.,C,L,5.11,190,NA,NA,6,9.69,58.13,01:31,12:01,-5,-,-,-,NA,NA,12,6,NA,NA,NA,NA,NA,NA,NA
+Lucas Lemieux,2005-09-29,NE,Rensselaer,ECAC,Fr.,LD,L,6.02.75,201,Zach Weissbach  1 780-819-5578,"Edmonton, AB",11,12.47,137.17,04:31,01:18,-36,-,-,-,NA,NA,22,9,NA,NA,NA,NA,NA,NA,NA
+Brian Lonergan,2005-12-28,NE,Bowling Green,CCHA,Fr.,RD,R,5.10.75,171,Matt Keator  781-771-7565,"Montvale, NJ",4,6.07,24.28,00:26,00:14,9,-,-,-,NA,NA,3,1,NA,NA,NA,NA,NA,NA,NA
+James Mackey,2005-10-15,NE,Harvard,ECAC,Fr.,LD,L,6.06.25,243,NA,"Philadelphia, PA",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Drew Mackie,2005-06-17,NE,Notre Dame,BigTen,Fr.,LD,L,6.00,188,NA,"Anchorage, AK",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,698061,2020,whl-us-prospect-draft,2,37,Seattle Thunderbirds,WHL
+Theodore Mallgrave,2005-04-26,NE,St. Lawrence,ECAC,Fr.,LD,L,6.02,198,Patrick Borer  1 (763) 528-0267,"Spring Lake, NJ",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Luke McCrady,2005-11-08,NE,Cornell,ECAC,Fr.,LD,L,6.01.25,181,NA,NA,1,6.42,6.42,-,00:41,5,-,-,-,NA,NA,2,-,643903,2020,whl-prospects-draft,6,130,Edmonton Oil Kings,WHL
+Hunter McInnes,2005-04-30,NE,Nebraska Omaha,NCHC,NA,RD,R,6.01,184,James Haddad  604-401-9891,"Nanaimo, BC",1,9.35,9.35,-,-,-5,-,-,-,NA,NA,1,-,535609,2020,whl-prospects-draft,9,186,Vancouver Giants,WHL
+Tom Molson,2005-01-05,NE,Yale,ECAC,NA,LW,L,5.07.5,148,NA,"Montréal, QC",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Zach Nehring,2005-03-07,NE,Western Michigan,NCHC,So.,RW,R,6.03,184,Eddie Ward  1 (678) 428-1237,"Minot, ND",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Payton Nelson,2005-01-17,NE,Denver,NCHC,Fr.,RW,R,5.11.25,175,Shawn Hunwick  1 586.822.0670,"Centennial, CO",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,711829,2020,whl-prospects-draft,10,201,Tri-City Americans,WHL
+Marton Nemes,2005-10-23,NE,Bentley,AHA,Fr.,RW,L,6.02,183,NA,"Szekesfehervar, Hungary",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Chris Pelosi,2005-03-06,NE,Quinnipiac,ECAC,So.,C,L,6.01.25,181,Mark Toof  1 (484) 535-0889,"Sewell, NJ",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Trip Pendy,2005-01-07,NE,Brown,ECAC,Fr.,C,L,6.01,205,Dean Grillo  1 (312) 829-1664,"Far Hills, NJ",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Joose Pesonen,2005-05-12,NE,Yale,ECAC,Fr.,LD,L,5.10,176,Markus Lehto  1 (312) 320-9056,"Kuopio, Finland",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Joshua Player,2005-05-13,NE,New Hampshire,H.E.,So.,RD,R,6.00,190,NA,NA,9,11.65,104.85,00:15,03:42,11,-,-,-,NA,NA,20,10,NA,NA,NA,NA,NA,NA,NA
+Aleksandr Rybakov,2005-01-14,NE,Providence,H.E.,Fr.,LD,L,6.02.75,213,NA,"Chelyabinsk, Russia",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+William Vote,2005-02-22,NE,Boston College,H.E.,Jr.,RW,R,5.08,155,Sean Coffey,"Arlington, MA",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Cole Ward,2005-11-12,NE,Michigan State,BigTen,Fr.,RD,R,6.04,185,Chad McDonald  1 (269) 788-5055,"Rochester, MI",5,2.3,11.5,00:13,02:05,7,-,-,-,NA,NA,5,2,NA,NA,NA,NA,NA,NA,NA
+Vasili Zelenov,2006-02-02,NE,Wisconsin,BigTen,Fr.,LW,L,6.00,191,Neville Rautert  1 49 176 70060041,"Moscow, Russia",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Zachary Schulz,2005-06-14,Niag,Wisconsin,BigTen,Jr.,LD,L,6.01,197,Pete Rutili  1 (312) 952-1115,"South Lyon, MI",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Rylan Bonkowski,2006-04-26,OPFA,Minnesota State,CCHA,Fr.,RD,R,5.10.75,170,Ross Gurney  1 (604) 733-8491,NA,4,7.32,29.3,12:48,01:25,-1,-,-,-,NA,NA,3,1,687832,2021,whl-prospects-draft,4,71,Seattle Thunderbirds,WHL
+Cooper Cleaves,2006-01-05,OPFA,Dartmouth,ECAC,Fr.,RD,R,6.03.25,203,Jerome Buckley  1 (617) 645-3511,"Riverside, CT",5,15.18,75.92,06:20,00:02,3,-,-,-,NA,NA,10,4,NA,NA,NA,NA,NA,NA,NA
+Eric (E.J.) Emery,2006-03-30,OPFA,North Dakota,NCHC,E.J.,RD,R,6.03.25,183,Scott Norton  1 (312) 330-0329,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+John Galanek,2006-06-04,OPFA,UMass Amherst,H.E.,Fr.,C,L,5.11,177,Vincent Fensore  1 (914) 610-6439,"Hopkinton, MA",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Charlie Michaud,2006-08-12,OPFA,Miami,NCHC,Fr.,LD,L,5.11.25,198,Scott Bartlett  1 585-383-1967,"Denver, CO",6,12.72,76.35,00:14,01:32,-8,-,-,-,NA,NA,8,2,NA,NA,NA,NA,NA,NA,NA
+Chase Stefanek,2006-08-01,OPFA,Harvard,ECAC,Fr.,C/LW,L,6.01.5,199,Mark Toof  1 (484) 535-0889,"Yorba Linda, CA",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Ryan MacPherson,2005-03-02,Ott,New Hampshire,H.E.,So.,C,L,6.00.5,179,Harold Konrad  1 226-346-4442,"Windsor, ON",11,9.37,103.02,00:58,-,16,-,-,-,NA,NA,17,12,613081,2021,ohl-priority-selection,9,171,Ottawa 67's,OHL
+Matt Lahey,2006-07-17,PG,Michigan State,BigTen,Fr.,LD,L,6.05.25,203,James Haddad  604-401-9891,"Victoria, BC",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Ben Riche,2005-03-15,PG,Quinnipiac,ECAC,Fr.,C,L,5.09.5,179,Chad Liley  1 (519) 520-8297,"Bethune, SK",3,4.12,12.37,-,-,-5,-,-,-,NA,NA,-,-,603569,2020,whl-prospects-draft,2,33,Moose Jaw Warriors,WHL
+Diego Buttazzoni,2006-01-13,Port,UMass Lowell,H.E.,Fr.,C,L,5.09,183,NA,NA,6,11.66,69.97,12:35,00:29,-16,-,-,-,NA,NA,15,7,708439,2021,whl-prospects-draft,2,37,Medicine Hat Tigers,WHL
+Josh Zakreski,2005-12-17,Port,North Dakota,NCHC,Fr.,LW,L,5.10.5,188,Jeff Helperl  1 (306) 220-6820,"Saskatoon, SK",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Ollie Josephson,2006-07-22,RD,North Dakota,NCHC,NA,C,L,6.00.5,190,Kevin Epp  1 (604) 980-4717,"Victoria, BC",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,705877,2021,whl-prospects-draft,1,5,Red Deer Rebels,WHL
+Luke Coughlin,2005-04-11,Rim,Maine,H.E.,Fr.,LD,L,5.09.5,180,Allain Roy  1 (314) 409-3397,"Charlottetown, PE",8,11.27,90.15,00:22,01:03,20,-,-,-,NA,NA,20,6,649021,2021,qmjhl-entry-draft,1,4,Rimouski Oc√©anic,QMJHL
+Will Horcoff,2007-01-23,Sag,Michigan,BigTen,So.,C,L,6.04.75,203,Matt Williams  1 (248) 978-7538,"Bloomfield Hills, MI",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lincoln Kuehne,2007-11-28,SC,Arizona State,NCHC,Fr.,RD,R,6.01.5*,203,Eddie Ward  1 (678) 428-1237,NA,13,8.13,105.68,00:21,19:47,-37,-,-,-,NA,NA,8,1,863700,2022,whl-us-prospect-draft,2,33,Swift Current Broncos,WHL
+Will Skahan,2006-05-14,Sea,Boston College,H.E.,So.,LD,L,6.04.5,215,Eddie Ward  1 (678) 428-1237,NA,13,13.38,173.92,00:12,31:44,1,-,-,-,NA,NA,30,9,597634,2021,whl-us-prospect-draft,2,26,Calgary Hitmen,WHL
+Justin Cloutier,2005-06-20,SSM,Arizona State,NCHC,Fr.,RW,R,5.08,181,Peter Wallen  011 46 (612) 655-2083,"Ottawa, ON",4,7.93,31.73,00:01,-,-33,-,-,-,NA,NA,5,3,649101,2021,ohl-priority-selection,1,18,Soo Greyhounds,OHL
+Austin Zemlak,2005-02-26,TC,Arizona State,NCHC,Fr.,LD,L,6.00.5,193,Shane Corston  1 (250)-803-6366,"Stony Plain, AB",4,5.83,23.32,-,00:18,8,-,-,-,NA,NA,2,-,506860,2020,whl-prospects-draft,1,9,Victoria Royals,WHL
+Mael St-Denis,2005-05-15,VDO,Clarkson,ECAC,Fr.,C,L,6.00,194,Dom Deblois  (819) 923-1034,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Nate Misskey,2005-01-12,Vic,UMass Lowell,H.E.,Fr.,RD,R,6.03.25,209,Jeff Helperl  1 (306) 220-6820,NA,12,15.65,187.83,31:17,24:56,-14,-,-,-,NA,NA,39,13,647080,2020,whl-prospects-draft,3,64,Victoria Royals,WHL
+Sam Hillebrandt,2005-02-21,Bar,Ohio State,BigTen,Fr.,G,L,6.00,173,Viktor Saljanin  1 (917) 418-7622,"Riverview, FL",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Brayden Gillespie,2005-07-23,Brm,Union,ECAC,NA,G,L,5.10.5,172,NA,"Oakville, ON",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,726290,2021,ohl-priority-selection,11,207,Guelph Storm,OHL
+Jack Ivankovic,2007-05-22,Brm,Michigan,BigTen,Fr.,G,L,5.11.5,173,Eric Faion,"Mississauga, ON",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,577179,2023,ohl-priority-selection,1,7,Mississauga Steelheads,OHL
+Alexis Cournoyer,2005-12-13,CB,Cornell,ECAC,Fr.,G,L,6.03,190,Paul Corbeil  1 (819) 696-2768,"Trois-Rivières, QC",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,643636,2021,qmjhl-entry-draft,13,233,Shawinigan Cataractes,QMJHL
+Steven Luciano,2007-03-01,Chi,Boston University,H.E.,Fr.,G,L,6.01,186,NA,"New Canaan, CT",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,690486,2023,qmjhl-american-draft,1,11,Chicoutimi Saguen√©ens,QMJHL
+Nicholas Kempf,2006-03-01,FA,Notre Dame,BigTen,So.,G,L,6.02,189,Bryan Mountain  1 (610) 525-5800,"Illinois, IL",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Bryant Lee,2006-07-14,FA,Michigan Tech,CCHA,So.,G,L,6.00,180,NA,"Houghton, MI",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Brady Morris,2006-02-01,FA,Princeton,ECAC,Fr.,G,L,5.10,160,NA,"Rye, NY",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Michael Chambre,2005-01-07,Kgn,Mercyhurst,AHA,So.,G,L,6.01.5,185,Jordan Neumann  1 (516) 446-3234,"Fort Myers, FL",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,723480,2021,ohl-priority-selection,9,164,Kingston Frontenacs,OHL
+Jackson Unger,2005-01-13,LB,Colorado College,NCHC,Fr.,G,R,6.01.75,195,Shane Corston  1 (250)-803-6366,"Calgary, AB",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,535616,2020,whl-prospects-draft,3,53,Moose Jaw Warriors,WHL
+Oliver Auyeung-Ashton,2005-04-11,NE,Northern Michigan,CCHA,Fr.,G,L,5.10,170,Carter Rhine  1 250-470-2025,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kristian Coombs,2005-06-28,NE,New Hampshire,H.E.,Fr.,G,L,5.11,172,Dominic Boily  314-775-4269,"Calgary, AB",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Michael Hrabal,2005-01-20,NE,UMass Amherst,H.E.,Jr.,G,L,6.06.75,215,Allan Walsh  1 (310) 493-3316,"Prague, Czech Republic",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Will Ingemann,2005-04-22,NE,St Thomas,CCHA,Fr.,G,L,5.10,179,NA,"Plymouth, MN",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Dylan Krick,2005-06-19,NE,Air Force,AHA,Fr.,G,L,6.00.75,152,NA,"West Chester, PA",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Danick Leroux,2005-09-02,NE,Holy Cross,AHA,Fr.,G,L,6.02,201,Charles Blais-Dionne  1 (418) 551-5577,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Martin Holtet Lundberg,2005-02-04,NE,Ferris State,CCHA,So.,G,L,6.01,172,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Carsen Musser,2005-05-19,NE,St Thomas,CCHA,So.,G,L,6.04,220,Eddie Ward  1 (678) 428-1237,"Sherburn, MN",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,664634,2020,whl-prospects-draft,11,242,Portland Winterhawks,WHL
+Stephen Peck,2005-01-18,NE,Michigan,BigTen,Fr.,G,L,6.02.25,180,Jim Hughes  1 (734) 276-1891,"New York, NY",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Ryan Sanborn,2005-01-15,NE,Connecticut,H.E.,Fr.,G,L,6.03,182,George Bazos  1 (914) 645-9846,"Brookfield, CT",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,599423,2021,qmjhl-american-draft,1,16,Chicoutimi Saguen√©ens,QMJHL
+Sam Scopa,2005-01-10,NE,Quinnipiac,ECAC,Fr.,G,L,5.11.75,183,Jerome Buckley  1 (617) 645-3511,"Lexington, MA",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,694056,2021,qmjhl-american-draft,2,20,Cape Breton Eagles,QMJHL
+Hampton Slukynsky,2005-07-02,NE,Western Michigan,NCHC,So.,G,L,6.01.5,189,Dean Grillo  1 (312) 829-1664,"Warroad, MN",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Melvin Strahl,2005-03-18,NE,Michigan State,BigTen,Fr.,G,L,6.03.25,166,William Kawam  1 226-346-4442,"Solleftea, Sweden",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Samuel Urban,2005-05-01,NE,Arizona State,NCHC,Fr.,G,L,6.00.25,209,John Osei-Tutu,"Dolne Kockovce, Slovakia",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Calvin Vachon,2005-07-19,NE,Alaska-Fairbanks,D1Ind,Fr.,G,L,5.11,167,NA,"Redondo Beach, CA",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,603225,2020,whl-us-prospect-draft,2,31,Kamloops Blazers,WHL
+Aiden Wright,2005-10-26,NE,Vermont,H.E.,Fr.,G,L,6.00.25,182,John Osei-Tutu,"Wake Forest, NC",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Mikhail Yegorov,2006-03-07,NE,Boston University,H.E.,So.,G,L,6.05,180,Craig Oster  1 (416) 818-5411,"St. Petersburg, Russia",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Kam Hendrickson,2006-01-09,OPFA,Connecticut,H.E.,Fr.,G,R,6.00.25,171,NA,"Carver, MN",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Daniel Moor,2006-01-17,OPFA,Princeton,ECAC,Fr.,G,L,6.01.5,187,Jerome Buckley  1 (617) 645-3511,"Omaha, NE",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Evan Zhang,2006-02-02,OPFA,Harvard,ECAC,So.,G,L,6.02,160,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+John Parsons,2006-01-15,Ott,Providence,H.E.,Fr.,G,L,6.03.25,194,John Osei-Tutu,"Cortland, NY",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,722935,2022,ohl-priority-selection,4,70,Ottawa 67's,OHL
+Nate Krawchuk,2005-07-04,Sby,Rensselaer,ECAC,Fr.,G,L,6.01.5,182,Adrian Gedye  1 (705) 929-6127,"Thunder Bay, ON",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Louka Cloutier,2006-08-22,She,Boston College,H.E.,Fr.,G,L,6.01.5,167,Jonathan Lachance  1 418-998-9821,"Sherbrooke, QC",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,702282,2023,qmjhl-entry-draft,6,110,Sherbrooke Phoenix,QMJHL
+Louka Cloutier,2006-08-22,She,Boston College,H.E.,Fr.,G,L,6.01.5,167,Jonathan Lachance  1 418-998-9821,"Sherbrooke, QC",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,702282,2022,qmjhl-entry-draft,2,34,Cape Breton Eagles,QMJHL
+Dawson Cowan,2005-09-28,Spkn,Nebraska Omaha,NCHC,Fr.,G,L,6.02,186,Ray Petkau  1 (204) 371-9146,"Warren, MB",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Johnny Hicks,2005-04-11,Vic,Denver,NCHC,Fr.,G,L,5.09,152,Brandon Doan  1 587-785-9380,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Trey Augustine,2005-02-23,Wsr,Michigan State,BigTen,Jr.,G,L,6.01.25,190,Jeff Boston  1 (217)898-4526,"South Lyon, MI",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,710572,2021,ohl-priority-selection,9,163,Windsor Spitfires,OHL
