@@ -5,7 +5,15 @@ library(jsonlite)
 library(purrr)
 library(stringi)
 
-# bring in Mike's list
+# This code is designed to take Instat NCAA Division 1 data and
+# combine it with data from the CHL drafts to see skater stats
+# Goalies are included but no stats are shown.
+
+# step 1 > go to instat and save skater data from NCAA Division 1
+# save the file as a csv file with format of players_monthday_year
+# example: "players_nov23_25.csv"
+
+# bring in Mike's list he provided with players and their agents
 agents <- read_csv('ncaa_list_with_agents_cleaned.csv') %>% 
   clean_names() %>% 
   mutate(dob = as.Date(birth_date)) %>% 
@@ -13,17 +21,17 @@ agents <- read_csv('ncaa_list_with_agents_cleaned.csv') %>%
   unite("player", first, last, sep = " ", remove = TRUE) %>% 
   select(player, dob, status:hometown)
 
-# bring in instat NCAA Division 1 skater data
+# ingest instat NCAA Division 1 skater data
 # save the excel file as a csv with naming structure shown in files
 # join with draft data
-instatDF <- read_csv('skaters_nov23_25.csv') %>% 
+instatDF <- read_csv('players_nov23_25.csv') %>% 
   clean_names() %>% 
   mutate(year = year(date_of_birth)) %>% 
   filter(year %in% c('2005', '2006', '2007', '2008', '2009')) %>% 
   select(player:shots_on_goal,year)
 
 # combine Instat data with draft picks
-result <- agents %>%
+combinedDF <- agents %>%
   left_join(instatDF, by = c("player")) %>%
   select(-team.y, -position, -year, -x_g_per_goal) %>% 
   rename(NCAA_team = 'team.x')
@@ -32,7 +40,7 @@ result <- agents %>%
 draftPicks <- read_csv('draftPicks_since_2019.csv')
 
 # build find report
-final_report <- result %>% 
+final_report <- combinedDF %>% 
   left_join(draftPicks, by = c("player", "dob")) %>% 
   separate(time_on_ice, into = c("min", "sec"), sep = ":", fill = "right") %>%
   mutate(
@@ -50,8 +58,8 @@ final_report <- result %>%
   arrange(desc(`pts/gp`), pos == "G")
 
 # check and see if players appear
-players_only_in_result2 <- final_report %>%
-  anti_join(result, by = "player")
+players_only_in_final_report <- final_report %>%
+  anti_join(combinedDF, by = "player")
 
 # see if there are duplicates
 # seems to be duplicates due to qmjhl entry draft where players get drafted a second time
